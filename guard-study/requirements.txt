@@ -1,0 +1,6 @@
+# Tested with Python 3.14.2
+numpy==2.6.0
+scipy==1.18.1
+tifffile==2026.12.12
+requests==2.34.2
+imagecodecs==2026.11.11

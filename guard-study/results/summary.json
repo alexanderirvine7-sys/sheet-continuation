@@ -1,0 +1,24 @@
+{
+  "control_exports": {
+    "B": 1,
+    "G": 0
+  },
+  "prevented_controls": [
+    8
+  ],
+  "reduction": 0.08333333333333333,
+  "injected_exports": {
+    "B": 12,
+    "G": 12
+  },
+  "paired_hits": {
+    "B": 3398,
+    "G": 3398
+  },
+  "total_positions": 5916,
+  "lost_exports": {},
+  "lost_hits": 0,
+  "lost_yield": 0.0,
+  "worst_site_loss": 0,
+  "raw_hits": 3398
+}

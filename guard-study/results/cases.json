@@ -1,0 +1,1450 @@
+[
+  {
+    "row": {
+      "index": 0,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 77,
+      "column": 15,
+      "ct_sha256": "f8080c6782218b343a13efaf0c5b8b2146ec9649c2a814f89edd30de8b3c73a7",
+      "median_gap": 37.48808632989219,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 160
+    },
+    "targets": [
+      "w058",
+      "w060"
+    ],
+    "design": {
+      "width": 3.0,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 37.48808632989219,
+      "minimum_gap": 29.650419958550756,
+      "peak_shift": 41.468371403012455,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.22476285476995367,
+      "shared_weight": 1.0,
+      "shared_gap": 37.48808632989219
+    }
+  },
+  {
+    "row": {
+      "index": 0,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 77,
+      "column": 15,
+      "ct_sha256": "23dd47a922dba32bbcb3b59640e043febaf82187c0c8a1409d745cf7aa2500f6",
+      "median_gap": 18.836378484466813,
+      "reasons": [
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 3.0,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": 18.836378484466813,
+      "minimum_gap": -0.16515209173650258,
+      "peak_shift": 28.16373594594676,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 12,
+      "pitch": 2.5,
+      "slope_residual": 0.1997482272708533,
+      "shared_weight": 1.0,
+      "shared_gap": 18.836378484466813
+    }
+  },
+  {
+    "row": {
+      "index": 1,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 108,
+      "column": 270,
+      "ct_sha256": "f32ea7f3f2eeec2188646e641f7254f2ffa382ac3eb9c9dd2d2d3bc46c8f7bf0",
+      "median_gap": -29.48121193341167,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 293
+    },
+    "targets": [
+      "w062",
+      "w060"
+    ],
+    "design": {
+      "width": 4.5,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -29.48121193341167,
+      "minimum_gap": 24.301115004787018,
+      "peak_shift": 40.77660880057644,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.17339548048463632,
+      "shared_weight": 1.0,
+      "shared_gap": -29.48121193341167
+    }
+  },
+  {
+    "row": {
+      "index": 1,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 108,
+      "column": 270,
+      "ct_sha256": "1b2bb677197454a8bf7dc80120332f4c9cca8cb060d26ea937bdfa3386fe4f75",
+      "median_gap": -5.7570815868220615,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 4.5,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths"
+      ],
+      "median_gap": -5.7570815868220615,
+      "minimum_gap": 0.6055676740735906,
+      "peak_shift": 10.649450727818678,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.22054783237605013,
+      "shared_weight": 1.0,
+      "shared_gap": -5.7570815868220615
+    }
+  },
+  {
+    "row": {
+      "index": 2,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 150,
+      "column": 99,
+      "ct_sha256": "5466af88c3557bd90d6c3860cd8332c7e9b398c4edb999336743f8b3b0826615",
+      "median_gap": -25.75129851084705,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 255
+    },
+    "targets": [
+      "w060",
+      "w058"
+    ],
+    "design": {
+      "width": 6.0,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -25.75129851084705,
+      "minimum_gap": 16.30621638031661,
+      "peak_shift": 35.45389875494708,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.0991372574504733,
+      "shared_weight": 0.0,
+      "shared_gap": -24.321506097563017
+    }
+  },
+  {
+    "row": {
+      "index": 2,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 150,
+      "column": 99,
+      "ct_sha256": "35b5cdb38a9be048c6322a9a1396fc861679161ff9e9090cbf26b2523fdad2f8",
+      "median_gap": -0.7906775898431262,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 6.0,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": -0.7906775898431262,
+      "minimum_gap": -3.0319550122184826,
+      "peak_shift": 9.738949622674323,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 79,
+      "pitch": 2.5,
+      "slope_residual": 0.08651941873041624,
+      "shared_weight": 0.0,
+      "shared_gap": -1.1824762307338093
+    }
+  },
+  {
+    "row": {
+      "index": 3,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 58,
+      "column": 241,
+      "ct_sha256": "162ce7f92b4ca07a19687f381ac9b9fd427c9e2576762452ca36fdda5a40240b",
+      "median_gap": 16.71633247909986,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 184
+    },
+    "targets": [
+      "w060",
+      "w062"
+    ],
+    "design": {
+      "width": 3.0,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 16.71633247909986,
+      "minimum_gap": 12.277333575179757,
+      "peak_shift": 27.16355416097342,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.1491437054403842,
+      "shared_weight": 0.5657482176153672,
+      "shared_gap": 17.71576124527551
+    }
+  },
+  {
+    "row": {
+      "index": 3,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 58,
+      "column": 241,
+      "ct_sha256": "92415be778ac43291c62e6f86d6fb40f34251a6e4152f3fcd994d1254934409a",
+      "median_gap": -7.051811095554838,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 3.0,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "median_gap": -7.051811095554838,
+      "minimum_gap": 2.85221759704684,
+      "peak_shift": 14.157893006175783,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.15879067162403412,
+      "shared_weight": 0.9516268649613646,
+      "shared_gap": -6.918429077011794
+    }
+  },
+  {
+    "row": {
+      "index": 4,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 61,
+      "column": 130,
+      "ct_sha256": "ce66f78a14eec12f226c7df50e7f6e25f08c8979a0ea87bd62239ef39186a15d",
+      "median_gap": 25.8777812528486,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 458
+    },
+    "targets": [
+      "w058",
+      "w060"
+    ],
+    "design": {
+      "width": 4.5,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 25.8777812528486,
+      "minimum_gap": 19.02923415318442,
+      "peak_shift": 30.053733456764085,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.14744412680226937,
+      "shared_weight": 0.4977650720907745,
+      "shared_gap": 24.575282801078874
+    }
+  },
+  {
+    "row": {
+      "index": 4,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 61,
+      "column": 130,
+      "ct_sha256": "873b90cc76f74e660304702bd8267a1799794a11965ddc32b3b8c6f893691c2e",
+      "median_gap": 1.19698553846063,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 4.5,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": 1.19698553846063,
+      "minimum_gap": -2.2995266013315816,
+      "peak_shift": 10.920291012751662,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 241,
+      "pitch": 2.5,
+      "slope_residual": 0.1520759324020736,
+      "shared_weight": 0.6830372960829434,
+      "shared_gap": 0.6458292412614592
+    }
+  },
+  {
+    "row": {
+      "index": 5,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 167,
+      "column": 51,
+      "ct_sha256": "3e66fa3167195c9613100306d44082e48dca0f695f538b10f966e7c08e00259c",
+      "median_gap": -33.4156779292117,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 438
+    },
+    "targets": [
+      "w062",
+      "w060"
+    ],
+    "design": {
+      "width": 6.0,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -33.4156779292117,
+      "minimum_gap": 18.88654979573693,
+      "peak_shift": 42.296877586360466,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.12773272764079904,
+      "shared_weight": 0.0,
+      "shared_gap": -37.94645705852994
+    }
+  },
+  {
+    "row": {
+      "index": 5,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 167,
+      "column": 51,
+      "ct_sha256": "95f33143ec4e3ca6df6706fc027686d93cc11f5549733f0b94e7ec46e6a06e5f",
+      "median_gap": -3.943141409761271,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 6.0,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": -3.943141409761271,
+      "minimum_gap": -0.6143966132543949,
+      "peak_shift": 8.125537240413509,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 9,
+      "pitch": 2.5,
+      "slope_residual": 0.10392773316887456,
+      "shared_weight": 0.0,
+      "shared_gap": -2.6176233983388895
+    }
+  },
+  {
+    "row": {
+      "index": 6,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 205,
+      "column": 162,
+      "ct_sha256": "9f86b685143042ba4d1b638f1a07ee5e21d670de1b9ba1a8650c6bce22934256",
+      "median_gap": -19.25667789978474,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 193
+    },
+    "targets": [
+      "w060",
+      "w058"
+    ],
+    "design": {
+      "width": 3.0,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -19.25667789978474,
+      "minimum_gap": 11.595200765568585,
+      "peak_shift": 28.24512461870391,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.23187192275927937,
+      "shared_weight": 1.0,
+      "shared_gap": -19.25667789978474
+    }
+  },
+  {
+    "row": {
+      "index": 6,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 205,
+      "column": 162,
+      "ct_sha256": "493dbb5a737867fc88a52d86ebb8c38621cf305ae5942a51b8679f7ad7cdb5d4",
+      "median_gap": 1.1582587451950364,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 3.0,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": 1.1582587451950364,
+      "minimum_gap": -2.888877124567125,
+      "peak_shift": 11.47189295510837,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 337,
+      "pitch": 2.5,
+      "slope_residual": 0.20222262060312862,
+      "shared_weight": 1.0,
+      "shared_gap": 1.1582587451950364
+    }
+  },
+  {
+    "row": {
+      "index": 7,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 107,
+      "column": 130,
+      "ct_sha256": "ad18e9038fbdcdb400288d67aa8a4a22a497ad26110690442bb03ac2bf86be60",
+      "median_gap": 24.770854944529113,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 379
+    },
+    "targets": [
+      "w060",
+      "w062"
+    ],
+    "design": {
+      "width": 4.5,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 24.770854944529113,
+      "minimum_gap": 19.766276279745785,
+      "peak_shift": 31.277049761071716,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.1552338010496234,
+      "shared_weight": 0.8093520419849354,
+      "shared_gap": 25.565833230980246
+    }
+  },
+  {
+    "row": {
+      "index": 7,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 107,
+      "column": 130,
+      "ct_sha256": "369139b58de2b292c3eb69376c04f17acee1868624c9ec7d2f8cec5c3bfe6a98",
+      "median_gap": -7.250939934015958,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 4.5,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "median_gap": -7.250939934015958,
+      "minimum_gap": 1.6503012440013756,
+      "peak_shift": 28.983697425774913,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.13363445634255866,
+      "shared_weight": 0.0,
+      "shared_gap": -9.546560945952379
+    }
+  },
+  {
+    "row": {
+      "index": 8,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 41,
+      "column": 263,
+      "ct_sha256": "3be0fd1ce5351c6924d759751a075d5a1344edc88add4bf0897e4a8f471d2944",
+      "median_gap": 33.67072744545287,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 50
+    },
+    "targets": [
+      "w058",
+      "w060"
+    ],
+    "design": {
+      "width": 6.0,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 33.67072744545287,
+      "minimum_gap": 31.665236586008106,
+      "peak_shift": 39.21043419690457,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.21103282535675338,
+      "shared_weight": 1.0,
+      "shared_gap": 33.67072744545287
+    }
+  },
+  {
+    "row": {
+      "index": 8,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 41,
+      "column": 263,
+      "ct_sha256": "bb566cc4cb90c28421d30ecdfde3627ee6f3af1158a19ece2f768c929643c35b",
+      "median_gap": 10.58862154353991,
+      "reasons": [],
+      "B": true,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 6.0,
+      "center": 1.25,
+      "tilt": 0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 10.58862154353991,
+      "minimum_gap": 7.631182037217888,
+      "peak_shift": 17.460934536575884,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.22725050223803056,
+      "shared_weight": 1.0,
+      "shared_gap": 10.58862154353991
+    }
+  },
+  {
+    "row": {
+      "index": 9,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 188,
+      "column": 233,
+      "ct_sha256": "37ce222fd1e4776e8bdf195851582bdf1d246fdc1ef567f82519d5b4de945431",
+      "median_gap": -33.55686812337163,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 246
+    },
+    "targets": [
+      "w062",
+      "w060"
+    ],
+    "design": {
+      "width": 3.0,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -33.55686812337163,
+      "minimum_gap": 30.222788415896,
+      "peak_shift": 38.90647032945528,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.17874650628726113,
+      "shared_weight": 1.0,
+      "shared_gap": -33.55686812337163
+    }
+  },
+  {
+    "row": {
+      "index": 9,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 188,
+      "column": 233,
+      "ct_sha256": "032aa659b0d457d8465d1ed1ec37a177b00a05fb600963ca96a5511f048729e9",
+      "median_gap": -5.457093490383546,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 3.0,
+      "center": -1.25,
+      "tilt": 0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion"
+      ],
+      "median_gap": -5.457093490383546,
+      "minimum_gap": 1.7985237604945414,
+      "peak_shift": 11.651668489053415,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.1656169902974415,
+      "shared_weight": 1.0,
+      "shared_gap": -5.457093490383546
+    }
+  },
+  {
+    "row": {
+      "index": 10,
+      "kind": "injected",
+      "source": "w058",
+      "donor": "w060",
+      "row": 96,
+      "column": 286,
+      "ct_sha256": "3574da9d005c10f9705843278ef893f4822a52ada71ef3194b46ddfe01feb4f0",
+      "median_gap": -27.62894608844998,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 351
+    },
+    "targets": [
+      "w060",
+      "w058"
+    ],
+    "design": {
+      "width": 4.5,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": -27.62894608844998,
+      "minimum_gap": 20.8372492386792,
+      "peak_shift": 39.48426848095499,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.24469996475624256,
+      "shared_weight": 1.0,
+      "shared_gap": -27.62894608844998
+    }
+  },
+  {
+    "row": {
+      "index": 10,
+      "kind": "control",
+      "source": "w058",
+      "donor": "w060",
+      "row": 96,
+      "column": 286,
+      "ct_sha256": "e6cd3e5f1efc982796824aaa7dd0eeed59de13460915d9118ed2643e95ae0a8f",
+      "median_gap": 3.562083788648637,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 4.5,
+      "center": 1.25,
+      "tilt": -0.3,
+      "reverse": true
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": 3.562083788648637,
+      "minimum_gap": -1.6210867946843128,
+      "peak_shift": 10.860400633510086,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 37,
+      "pitch": 2.5,
+      "slope_residual": 0.2519090363414291,
+      "shared_weight": 1.0,
+      "shared_gap": 3.562083788648637
+    }
+  },
+  {
+    "row": {
+      "index": 11,
+      "kind": "injected",
+      "source": "w060",
+      "donor": "w062",
+      "row": 48,
+      "column": 301,
+      "ct_sha256": "ff06f1df6b871e29c18748472c0da1e325249862a1a1374b3a05d1e645535231",
+      "median_gap": 22.048388105675706,
+      "reasons": [],
+      "B": true,
+      "G": true,
+      "raw_paired": 391
+    },
+    "targets": [
+      "w060",
+      "w062"
+    ],
+    "design": {
+      "width": 6.0,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": true,
+      "reasons": [],
+      "median_gap": 22.048388105675706,
+      "minimum_gap": 18.80937187499882,
+      "peak_shift": 38.960477908419016,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 0,
+      "pitch": 2.5,
+      "slope_residual": 0.2304940117087906,
+      "shared_weight": 1.0,
+      "shared_gap": 22.048388105675706
+    }
+  },
+  {
+    "row": {
+      "index": 11,
+      "kind": "control",
+      "source": "w060",
+      "donor": "w062",
+      "row": 48,
+      "column": 301,
+      "ct_sha256": "8d03885f49282e6abc7bf37b016254e570a0fb1bc3ea6d389e99fa320b99d6ed",
+      "median_gap": 1.7844799355009617,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "B": false,
+      "G": false,
+      "raw_paired": null
+    },
+    "targets": [],
+    "design": {
+      "width": 6.0,
+      "center": -1.25,
+      "tilt": -0.3,
+      "reverse": false
+    },
+    "report": {
+      "export": false,
+      "reasons": [
+        "Insufficient separation",
+        "Insufficient support from pooled CT motion",
+        "Overlapping or touching paths",
+        "Contact between meshes"
+      ],
+      "median_gap": 1.7844799355009617,
+      "minimum_gap": -2.3445163226316446,
+      "peak_shift": 13.926218142965041,
+      "geometry": [
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        },
+        {
+          "ok": true,
+          "triangles": 896,
+          "invalid_vertices": 0,
+          "degenerate_triangles": 0,
+          "reversed_edges": 0,
+          "alternate_diagonal_warnings": 0,
+          "intersections": 0
+        }
+      ],
+      "contacts": 83,
+      "pitch": 2.5,
+      "slope_residual": 0.19678812085946146,
+      "shared_weight": 1.0,
+      "shared_gap": 1.7844799355009617
+    }
+  }
+]

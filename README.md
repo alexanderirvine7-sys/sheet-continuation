@@ -31,6 +31,16 @@ python sheet_continuation.py --demo --out trial
 
 Open `trial/review.html` to compare the two paths with the underlying CT. The first run fetches about 39 MB of public scan and guide data. Reuse the cache and choose a new output folder to compare `--adaptive`, or try the full strip with `--demo --knots 45,52 50,80 51,100 53,148 --out strip-trial`. For offline inspection, open either viewer in the extracted project. See [data attribution and noncommercial use](DATA.md) before reusing images or outputs.
 
+## Start from a reported XYZ position
+
+Use `--xyz X Y Z` in place of `--row` and `--column` to look up the closest valid guide vertex in native scan voxels. This supports positions shared in [Villa issue 3076](https://github.com/ScrollPrize/villa/issues/3076). The command prints the grid location and distance. It rejects exact ties and distances over 24 voxels. If rounding could change the result, it prints the second candidate as well. Inspect the selected site before relying on either output.
+
+```sh
+python sheet_continuation.py --demo --xyz 4323 2684 3644 --adaptive --guard --out checked
+```
+
+This example selects row 51, column 100, with a warning for row 50, column 100. Both rows are close to the rounded point. `report.json` records the selected vertex, distances and alternate location. The optional separation check applies only in adaptive patch mode.
+
 ## Try it offline
 
 Open **results/Review.html** in a browser after downloading the repository. No server is needed. Select any of 43 sites, move through nine curved CT sections, toggle the paths and compare the method with alternatives. Sites 0–8 also have matched flat textures and axial CT. The viewer includes rejected traces so you can inspect what went wrong.
@@ -88,6 +98,14 @@ When two adjacent surfaces bend together, the [optional adaptive mode](ADAPTIVE.
 On twelve **new** PHerc. 1447 patches with simulated tilted switches on real CT, paired agreement rose from 44.3% to 58.5%. The adaptive version improved ten patches and worsened two. Both methods split one of twelve corresponding unmodified controls. On the nine reported PHerc. 139 sites, which informed development, agreement rose from 77.3% to 78.3%. The existing m7-based Retrace method retains the lead on the eight shared sites. The new test and original gallery have separate results.
 
 ![Standard and adaptive estimates on all 12 new PHerc. 1447 windows, with per-position agreement and control results.](results/tilted/Comparison.png)
+
+## When to withhold an export
+
+With `--adaptive --guard`, a pair also needs a median separation of at least five tracking steps. This is 12.5 voxels at the tested pitch. The flag affects the decision to write the two meshes. It leaves their proposed coordinates and the review image unchanged.
+
+In a [follow-up on twelve new PHerc. 1447 sites](guard-study/README.md), this rule withheld the only split on an unmodified guide. Both choices exported all twelve simulated switches and matched both targets at 3,398/5,916 positions (57.44%). At site 8 the injected switch still passed with only 50/493 matches. The study used simulated errors in measured CT and a locally recorded test plan. An unmodified guide can itself contain errors. This small sample cannot establish safety.
+
+[Chart](guard-study/results/Guard.png) · [Per-site results](guard-study/results/scores.csv) · [Selection and analysis plan](guard-study/guard.md) · [Original submission snapshot](https://github.com/alexanderirvine7-sys/sheet-continuation/tree/d9f780b5cb3e2cef8f925c1b91f2dede63951174)
 
 ## Reproduce
 

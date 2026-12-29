@@ -12,8 +12,8 @@ from pathlib import Path
 from uuid import uuid4
 
 import numpy as np
-from scipy.ndimage import gaussian_filter, map_coordinates
 import tifffile
+from scipy.ndimage import gaussian_filter, map_coordinates
 
 
 def _scale(meta):
@@ -29,7 +29,7 @@ def read(folder):
     """Read grid and metadata. Use -1 for missing or masked XYZ triples.
 
     For compatibility with strict readers, accept only 255 in mask.tif.
-    No mask is required when validity is already encoded in XYZ.
+    Z must be strictly positive for compatibility with Volume Cartographer.
     """
     folder = Path(folder)
     meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
@@ -38,7 +38,7 @@ def read(folder):
     if any(p.ndim != 2 or p.shape != planes[0].shape for p in planes):
         raise ValueError("Expected three equally sized 2D coordinate planes")
     grid = np.stack(planes, axis=-1).astype(float)
-    valid = np.all(np.isfinite(grid) & (grid >= 0), axis=-1)
+    valid = np.all(np.isfinite(grid) & (grid >= 0), axis=-1) & (grid[..., 2] > 0)
     if (folder / "mask.tif").exists():
         mask = tifffile.imread(folder / "mask.tif")
         if mask.shape != valid.shape or mask.dtype != np.uint8:
@@ -101,7 +101,7 @@ def write(folder, xyz, meta, axis, provenance):
         raise ValueError("Expected tracking-order XYZ [29,W,3] with odd W >= 17 and axis x or y")
     if axis == "x":
         xyz = xyz.swapaxes(0, 1)
-    valid = np.all(np.isfinite(xyz) & (xyz >= 0), axis=-1)
+    valid = np.all(np.isfinite(xyz) & (xyz >= 0), axis=-1) & (xyz[..., 2] > 0)
     if not valid.any() or not np.all(valid | np.all(xyz == -1, axis=-1)):
         raise ValueError("Expected valid coordinates or explicit (-1,-1,-1) gaps")
     points = xyz[valid]

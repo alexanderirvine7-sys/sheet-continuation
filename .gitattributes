@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the archived benchmark inputs and outputs.
+* -text
+*.png binary
+*.tif binary
+*.npz binary

@@ -78,9 +78,7 @@ def _follow(row, col, width):
         dx = interp(col, i, now)
         shape = np.r_[0, np.cumsum(0.5 * (dx[1:] + dx[:-1]))]
         now = shape + gaussian_filter1d(now - shape, width)
-        offset[i] = (0.98 * now + 0.02 * gaussian_filter1d(now, width)).clip(
-            1, depth - 2
-        )
+        offset[i] = (0.98 * now + 0.02 * gaussian_filter1d(now, width)).clip(1, depth - 2)
     return offset - center
 
 
@@ -98,8 +96,66 @@ def trace(ct, pitch=2.5):
         raise ValueError("Expected finite CT and a positive finite pitch")
     row, col = _flows(ct, pitch)
     width = 40.0 / pitch
-    return np.stack(
-        [_follow(row, col, width), _follow(-row[::-1], col[::-1], width)[::-1]]
+    return np.stack([_follow(row, col, width), _follow(-row[::-1], col[::-1], width)[::-1]])
+
+
+# Locate an XYZ report on the guide grid
+
+
+def locate(grid, xyz, max_distance=24.0):
+    """Find the nearest valid guide vertex in scan XYZ voxels, before axis swaps.
+
+    Pass the grid returned by read() to respect mask.tif. Distances refer to
+    vertices, not an interpolated surface. Ties need an explicit row and column.
+    If the input was rounded to whole voxels, either distance can change by
+    sqrt(3)/2. A margin <= sqrt(3) leaves the winner potentially uncertain.
+    This warning says nothing about which sheet is correct. field() must still
+    verify the selected patch and its halo.
+    """
+    g = np.asarray(grid)
+    q = np.asarray(xyz, dtype=float)
+    cap = float(max_distance)
+    bound = np.iinfo(np.int32).max
+    if g.ndim != 3 or g.shape[2] != 3 or not g.size or g.dtype.kind not in "fiu":
+        raise ValueError("Expected a nonempty numeric H x W x 3 guide")
+    if q.shape != (3,) or not np.all((q >= 0) & (q <= bound)):
+        raise ValueError("Expected three finite nonnegative XYZ voxel coordinates in int32 range")
+    if not 0 <= cap <= bound:
+        raise ValueError("Expected a finite nonnegative distance limit in int32 range")
+
+    # Keep two candidates per block. No spatial index or full-grid copy needed.
+    best = []
+    step = max(1, 262144 // g.shape[1])
+    for start in range(0, len(g), step):
+        block = g[start : start + step]
+        valid = np.all((block >= 0) & (block <= bound), axis=-1)
+        rows, cols = np.nonzero(valid)
+        if not rows.size:
+            continue
+        delta = block[rows, cols].astype(float) - q
+        d2 = np.einsum("ij,ij->i", delta, delta)
+        for _ in range(min(2, len(d2))):
+            i = d2.argmin()
+            best.append((math.sqrt(d2[i]), start + int(rows[i]), int(cols[i])))
+            d2[i] = np.inf
+        best = sorted(best)[:2]
+    if not best:
+        raise ValueError("Guide has no valid vertices")
+    distance, row, column = best[0]
+    if distance > cap:
+        raise ValueError(f"Nearest guide vertex is {distance:.6g} voxels away, limit {cap:g}")
+    second = best[1][0] if len(best) == 2 else None
+    if second is not None and math.isclose(second, distance, rel_tol=1e-12, abs_tol=1e-9):
+        raise ValueError(f"Tied vertices {best[0][1:]} and {best[1][1:]}. Specify row and column.")
+    return dict(
+        row=row,
+        column=column,
+        xyz=q.tolist(),
+        vertex_xyz=g[row, column].astype(float).tolist(),
+        distance=distance,
+        runner_up=list(best[1][1:]) if second is not None else None,
+        runner_up_distance=second,
+        uncertain=second is not None and second - distance <= math.sqrt(3),
     )
 
 
@@ -153,9 +209,7 @@ def pooled(ct, pitch):
         b = average(u * dz) / pitch
         delta = e - a
         return np.clip(
-            -2 * b * pitch / (delta + np.hypot(delta, 2 * b) + 1e-8),
-            -1.4 * pitch,
-            1.4 * pitch,
+            -2 * b * pitch / (delta + np.hypot(delta, 2 * b) + 1e-8), -1.4 * pitch, 1.4 * pitch
         )
 
     z = integrate(slope(dy), slope(dx))
@@ -184,9 +238,7 @@ def adaptive_trace(ct, pitch=2.5):
         or not np.isfinite(ct).all()
         or not 0 <= ct.min() <= ct.max() <= 255
     ):
-        raise ValueError(
-            "Expected a finite 113 x 65 x 157 slab in uint8 intensity units"
-        )
+        raise ValueError("Expected a finite 113 x 65 x 157 slab in uint8 intensity units")
     if not np.isfinite(pitch) or not 1.5 <= pitch <= 3.5:
         raise ValueError("Expected a pitch in the range 1.5 to 3.5")
     row, col = _flows(ct, pitch)
@@ -319,9 +371,7 @@ def check(xyz):
         alternate_diagonal_warnings=int(alt.sum()),
         intersections=contacts,
     )
-    return dict(
-        ok=bool(len(t)) and not any(warnings.values()), triangles=len(t), **warnings
-    )
+    return dict(ok=bool(len(t)) and not any(warnings.values()), triangles=len(t), **warnings)
 
 
 # Export decision
@@ -342,12 +392,8 @@ def solve(xyz, n, ct, pitch=2.5, *, adaptive=False):
         or n.shape != xyz.shape
         or ct.shape != (*xyz.shape[:2], 157)
     ):
-        raise ValueError(
-            "Expected a 113 x (8k+1) chart, k >= 8, with 157 CT samples per normal"
-        )
-    if not np.isfinite(xyz).all() or not np.allclose(
-        np.linalg.norm(n, axis=2), 1, atol=1e-5
-    ):
+        raise ValueError("Expected a 113 x (8k+1) chart, k >= 8, with 157 CT samples per normal")
+    if not np.isfinite(xyz).all() or not np.allclose(np.linalg.norm(n, axis=2), 1, atol=1e-5):
         raise ValueError("Expected finite coordinates and unit normals")
     if not 0 <= ct.min() <= ct.max() <= 255:
         raise ValueError("Expected CT values in [0,255]")
@@ -464,9 +510,7 @@ def _tiles(xyz, n, d):
                 ds = d[off : off + 52]
                 # Each coordinate is affine along a ray. Its extrema over
                 # the sampled interval occur at one of these two endpoints.
-                p = np.stack([x + ds.min() * v, x + ds.max() * v]).reshape(-1, 3)[
-                    :, ::-1
-                ]
+                p = np.stack([x + ds.min() * v, x + ds.max() * v]).reshape(-1, 3)[:, ::-1]
                 lo = np.floor(p.min(0)).astype(np.int64) // _B
                 hi = np.ceil(p.max(0)).astype(np.int64) // _B + 1
                 yield from product(*map(range, lo, hi))
@@ -483,15 +527,11 @@ def _remote(url, cache, lo, hi, cap, rays=None):
     if math.prod(map(int, end - start)) * _B**3 > max(64 * cap, 256 * 2**20):
         raise ValueError("Remote bounding box is too large")
     keys = (
-        sorted(set(_tiles(*rays)))
-        if rays is not None
-        else list(product(*map(range, start, end)))
+        sorted(set(_tiles(*rays))) if rays is not None else list(product(*map(range, start, end)))
     )
     size = len(keys) * _B**3
     if size > cap:
-        raise ValueError(
-            f"CT box needs {size // 2**20} MiB of chunks. Reduce the crop."
-        )
+        raise ValueError(f"CT box needs {size // 2**20} MiB of chunks. Reduce the crop.")
     folder = Path(cache) / hashlib.sha256(url.encode()).hexdigest()[:24]
     folder.mkdir(parents=True, exist_ok=True)
     meta = json.loads(_cached(url, folder, ".zarray"))
@@ -506,9 +546,7 @@ def _remote(url, cache, lo, hi, cap, rays=None):
     if any(k not in meta or meta[k] != v for k, v in expected.items()) or meta.get(
         "filters"
     ) not in ([], None):
-        raise ValueError(
-            "Expected remote raw uint8 Zarr v2 with 128³ slash-separated chunks"
-        )
+        raise ValueError("Expected remote raw uint8 Zarr v2 with 128³ slash-separated chunks")
     if len(meta["shape"]) != 3 or (hi > meta["shape"]).any():
         raise ValueError("CT box outside remote array")
     # Empty corners outside every ray tile are never sampled. Any failure
@@ -520,9 +558,7 @@ def _remote(url, cache, lo, hi, cap, rays=None):
         block = np.frombuffer(data, np.uint8).reshape((_B,) * 3)
         origin = np.array(key) * _B
         a, b = np.maximum(lo, origin), np.minimum(hi, origin + _B)
-        out[tuple(map(slice, a - lo, b - lo))] = block[
-            tuple(map(slice, a - origin, b - origin))
-        ]
+        out[tuple(map(slice, a - lo, b - lo))] = block[tuple(map(slice, a - origin, b - origin))]
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(copy, keys))
@@ -598,7 +634,7 @@ def read(folder):
     """Read grid and metadata. Use -1 for missing or masked XYZ triples.
 
     For compatibility with strict readers, accept only 255 in mask.tif.
-    No mask is required when validity is already encoded in XYZ.
+    Z must be strictly positive for compatibility with Volume Cartographer.
     """
     folder = Path(folder)
     meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
@@ -607,7 +643,7 @@ def read(folder):
     if any(p.ndim != 2 or p.shape != planes[0].shape for p in planes):
         raise ValueError("Expected three equally sized 2D coordinate planes")
     grid = np.stack(planes, axis=-1).astype(float)
-    valid = np.all(np.isfinite(grid) & (grid >= 0), axis=-1)
+    valid = np.all(np.isfinite(grid) & (grid >= 0), axis=-1) & (grid[..., 2] > 0)
     if (folder / "mask.tif").exists():
         mask = tifffile.imread(folder / "mask.tif")
         if mask.shape != valid.shape or mask.dtype != np.uint8:
@@ -637,9 +673,7 @@ def field(grid, r, c, axis):
     rc = np.mgrid[:113, :65] / 8 + 4
 
     def sample(g):
-        return np.stack(
-            [map_coordinates(a, rc, order=3) for a in g.transpose(2, 0, 1)], axis=-1
-        )
+        return np.stack([map_coordinates(a, rc, order=3) for a in g.transpose(2, 0, 1)], axis=-1)
 
     xyz = sample(patch)
     smooth = sample(gaussian_filter(patch, (1.45, 1.45, 0)))
@@ -669,12 +703,10 @@ def write(folder, xyz, meta, axis, provenance):
         or xyz.shape[1] % 2 != 1
         or axis not in ("x", "y")
     ):
-        raise ValueError(
-            "Expected tracking-order XYZ [29,W,3] with odd W >= 17 and axis x or y"
-        )
+        raise ValueError("Expected tracking-order XYZ [29,W,3] with odd W >= 17 and axis x or y")
     if axis == "x":
         xyz = xyz.swapaxes(0, 1)
-    valid = np.all(np.isfinite(xyz) & (xyz >= 0), axis=-1)
+    valid = np.all(np.isfinite(xyz) & (xyz >= 0), axis=-1) & (xyz[..., 2] > 0)
     if not valid.any() or not np.all(valid | np.all(xyz == -1, axis=-1)):
         raise ValueError("Expected valid coordinates or explicit (-1,-1,-1) gaps")
     points = xyz[valid]
@@ -710,18 +742,13 @@ def entry(ct, shifts, report):
     data = dict(report=report, sections=[])
     for j in range(0, ct.shape[1], 8):
         data["sections"].append(
-            dict(
-                image=pack(ct[:, j].T),
-                lines=np.round(shifts[:, :, j].astype(float), 2).tolist(),
-            )
+            dict(image=pack(ct[:, j].T), lines=np.round(shifts[:, :, j].astype(float), 2).tolist())
         )
     return data
 
 
 def save(items, path, summary=None):
-    data = json.dumps(
-        dict(items=items, summary=summary), separators=(",", ":"), allow_nan=False
-    )
+    data = json.dumps(dict(items=items, summary=summary), separators=(",", ":"), allow_nan=False)
     data = data.replace("<", r"\u003c")
     src = VIEWER
     Path(path).write_text(src.replace("/*DATA*/null", data), encoding="utf-8")
@@ -764,9 +791,7 @@ def strip_field(grid, knots, axis="y", margin=4):
 
     def sample(a):
         coords = rc - np.array([i, j])[:, None, None]
-        return np.stack(
-            [map_coordinates(b, coords, order=3) for b in a.transpose(2, 0, 1)], -1
-        )
+        return np.stack([map_coordinates(b, coords, order=3) for b in a.transpose(2, 0, 1)], -1)
 
     x = sample(patch)
     dy, dx = np.gradient(sample(gaussian_filter(patch, (2.6, 2.6, 0))), axis=(0, 1))
@@ -847,8 +872,28 @@ def strip_run(guide, scan, knots, out, cache, axis="y", margin=4, pitch=2.5):
 # Local patch
 
 
+def gap_guard(report, pitch):
+    """Require five tracking steps of median separation for adaptive exports."""
+    report["guard_min_gap"] = 5.0 * pitch
+    if report["export"] and abs(report["median_gap"]) < report["guard_min_gap"]:
+        report["export"] = False
+        report["reasons"].append("Median separation below five tracking steps")
+    return report
+
+
 def run(
-    guide, scan, row, column, axis, out, cache, pitch=2.5, max_mib=192, adaptive=False
+    guide,
+    scan,
+    row,
+    column,
+    axis,
+    out,
+    cache,
+    pitch=2.5,
+    max_mib=192,
+    adaptive=False,
+    guard=False,
+    xyz=None,
 ):
     guide, out = Path(guide), Path(out)
     if out.exists():
@@ -856,17 +901,30 @@ def run(
     if not 1.5 <= pitch <= 3.5:
         raise ValueError("This version expects 1.5 to 3.5 voxels per tracking step")
     grid, meta = read(guide)
+    if guard and not adaptive:
+        raise ValueError("--guard requires --adaptive")
+    location = None
+    if xyz is not None:
+        if row is not None or column is not None:
+            raise ValueError("Use --xyz or --row and --column separately")
+        location = locate(grid, xyz)
+        row, column = location["row"], location["column"]
+        print(
+            f"Nearest vertex at row {row}, column {column}, {location['distance']:.3f} voxels away."
+        )
+        if location["uncertain"]:
+            print(f"Rounding may change this choice. Also check {location['runner_up']}.")
+    elif row is None or column is None:
+        raise ValueError("Supply --xyz X Y Z or both --row and --column")
     xyz, n, d = field(grid, row, column, axis)
     ct = sample(scan, xyz, n, d, cache, max_mib)
     shifts, points, report = solve(xyz, n, ct, pitch, adaptive=adaptive)
+    if guard:
+        gap_guard(report, pitch)
+    if location is not None:
+        report["location"] = location
     report["site"] = dict(
-        id=0,
-        cohort="custom",
-        mesh=guide.name,
-        row=row,
-        col=column,
-        axis=axis,
-        group="custom",
+        id=0, cohort="custom", mesh=guide.name, row=row, col=column, axis=axis, group="custom"
     )
     info = dict(
         volume=str(scan),
@@ -876,36 +934,26 @@ def run(
         status="Experimental candidate. Verify in CT before use.",
         ct_sha256=hashlib.sha256(ct.astype("<f4").tobytes()).hexdigest(),
     )
+    if guard:
+        info["guard_min_gap"] = report["guard_min_gap"]
+    if location is not None:
+        info["location"] = location
     out.mkdir(parents=True, exist_ok=False)
     if report["export"]:
         for side, p in zip(("first", "last"), points):
             write(out / (side + ".tifxyz"), p, meta, axis, dict(info, anchor=side))
     save([entry(ct, shifts, report)], out / "review.html")
-    (out / "report.json").write_text(
-        json.dumps(dict(report, **info), indent=2), encoding="utf-8"
-    )
+    (out / "report.json").write_text(json.dumps(dict(report, **info), indent=2), encoding="utf-8")
     return report
 
 
 # Demonstration and command line
 DEMO_GUIDE = "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/"
 DEMO_FILES = {
-    "x.tif": (
-        466032,
-        "f1440121c43cc4d134f7f1828dba9bec4d3a7724c432da7660d543f2d21858b7",
-    ),
-    "y.tif": (
-        466032,
-        "36179f873268ad0fe60b3baa4cbec280a253a051b680a439ada36474167f1ef3",
-    ),
-    "z.tif": (
-        466032,
-        "aaee32e37cd1626000fbee8c32dbbd1736b5a9ed4394931a45b8c3c9f35b064c",
-    ),
-    "meta.json": (
-        318,
-        "0b8303cc21f733df8e58cd60be29a13e0ca71647013a7a8c25ec9d4b40e0fc92",
-    ),
+    "x.tif": (466032, "f1440121c43cc4d134f7f1828dba9bec4d3a7724c432da7660d543f2d21858b7"),
+    "y.tif": (466032, "36179f873268ad0fe60b3baa4cbec280a253a051b680a439ada36474167f1ef3"),
+    "z.tif": (466032, "aaee32e37cd1626000fbee8c32dbbd1736b5a9ed4394931a45b8c3c9f35b064c"),
+    "meta.json": (318, "0b8303cc21f733df8e58cd60be29a13e0ca71647013a7a8c25ec9d4b40e0fc92"),
 }
 DEMO_CT = "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/"
 
@@ -931,16 +979,27 @@ def example(cache):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("guide", nargs="?", type=Path, help="TIFXYZ guide folder")
-    p.add_argument(
-        "scan", nargs="?", help="ZYX Zarr level path or public HTTPS level URL"
-    )
-    p.add_argument(
-        "--demo", action="store_true", help="Download a public PHerc. 139 example"
-    )
+    p.add_argument("scan", nargs="?", help="ZYX Zarr level path or public HTTPS level URL")
+    p.add_argument("--demo", action="store_true", help="Download a public PHerc. 139 example")
     p.add_argument("--out", required=True, type=Path, help="New output directory")
     p.add_argument("--cache", type=Path, default=Path("cache"))
     p.add_argument("--axis", choices=("x", "y"), default="y")
     p.add_argument("--pitch", type=float, default=2.5)
+    p.add_argument(
+        "--xyz",
+        type=float,
+        nargs=3,
+        metavar=("X", "Y", "Z"),
+        help="Nearest guide vertex within 24 native scan voxels",
+    )
+    p.add_argument(
+        "--guard",
+        action="store_true",
+        help="Require five tracking steps of median separation in adaptive mode",
+    )
+    p.add_argument(
+        "--margin", type=int, choices=range(5), help="Guide intervals beyond the outer strip knots"
+    )
     p.add_argument("--row", type=int)
     p.add_argument("--column", type=int)
     p.add_argument("--adaptive", action="store_true", help="Share motion in patch mode")
@@ -953,6 +1012,16 @@ def main():
     a = p.parse_args()
     if a.out.exists():
         p.error("Choose a new output folder.")
+    if a.cache.resolve().is_relative_to(a.out.resolve()):
+        p.error("The cache must live outside the new output folder.")
+    if a.guard and not a.adaptive:
+        p.error("--guard requires --adaptive")
+    if a.knots and (a.adaptive or a.row is not None or a.column is not None or a.xyz is not None):
+        p.error("Use --knots separately from patch options.")
+    if a.xyz is not None and (a.row is not None or a.column is not None):
+        p.error("Supply --xyz or a row and column.")
+    if a.margin is not None and not a.knots:
+        p.error("--margin requires --knots")
     if a.demo:
         if (
             any(v is not None for v in (a.guide, a.scan, a.row, a.column))
@@ -961,7 +1030,7 @@ def main():
         ):
             p.error("--demo selects its own scan, guide, pitch, axis and patch center.")
         a.guide, a.scan = example(a.cache), DEMO_CT
-        if not a.knots:
+        if not a.knots and a.xyz is None:
             a.row, a.column = 51, 100
     if not (a.guide and a.scan):
         p.error("Supply a guide and scan, or use --demo.")
@@ -969,13 +1038,22 @@ def main():
     if a.knots:
         if a.adaptive or a.row is not None or a.column is not None:
             p.error("Use --knots alone for strips. Adaptive tracing is for patches.")
-        *_, report = strip_run(a.guide, a.scan, a.knots, **common)
+        *_, report = strip_run(
+            a.guide, a.scan, a.knots, margin=4 if a.margin is None else a.margin, **common
+        )
     else:
-        if a.row is None or a.column is None:
-            p.error(
-                "Provide both --row and --column for a patch, or --knots for a strip."
-            )
-        report = run(a.guide, a.scan, a.row, a.column, adaptive=a.adaptive, **common)
+        if a.xyz is None and (a.row is None or a.column is None):
+            p.error("Provide both --row and --column for a patch, or --knots for a strip.")
+        report = run(
+            a.guide,
+            a.scan,
+            a.row,
+            a.column,
+            adaptive=a.adaptive,
+            guard=a.guard,
+            xyz=a.xyz,
+            **common,
+        )
     print(
         "Two candidates for review"
         if report["export"]

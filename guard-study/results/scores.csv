@@ -1,0 +1,25 @@
+index,kind,source,donor,row,column,ct_sha256,median_gap,reasons,B,G,raw_paired
+0,injected,w058,w060,77,15,f8080c6782218b343a13efaf0c5b8b2146ec9649c2a814f89edd30de8b3c73a7,37.48808632989219,,True,True,160
+0,control,w058,w060,77,15,23dd47a922dba32bbcb3b59640e043febaf82187c0c8a1409d745cf7aa2500f6,18.836378484466813,Overlapping or touching paths | Contact between meshes,False,False,
+1,injected,w060,w062,108,270,f32ea7f3f2eeec2188646e641f7254f2ffa382ac3eb9c9dd2d2d3bc46c8f7bf0,-29.48121193341167,,True,True,293
+1,control,w060,w062,108,270,1b2bb677197454a8bf7dc80120332f4c9cca8cb060d26ea937bdfa3386fe4f75,-5.7570815868220615,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths,False,False,
+2,injected,w058,w060,150,99,5466af88c3557bd90d6c3860cd8332c7e9b398c4edb999336743f8b3b0826615,-25.75129851084705,,True,True,255
+2,control,w058,w060,150,99,35b5cdb38a9be048c6322a9a1396fc861679161ff9e9090cbf26b2523fdad2f8,-0.7906775898431262,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
+3,injected,w060,w062,58,241,162ce7f92b4ca07a19687f381ac9b9fd427c9e2576762452ca36fdda5a40240b,16.71633247909986,,True,True,184
+3,control,w060,w062,58,241,92415be778ac43291c62e6f86d6fb40f34251a6e4152f3fcd994d1254934409a,-7.051811095554838,Insufficient separation | Insufficient support from pooled CT motion,False,False,
+4,injected,w058,w060,61,130,ce66f78a14eec12f226c7df50e7f6e25f08c8979a0ea87bd62239ef39186a15d,25.8777812528486,,True,True,458
+4,control,w058,w060,61,130,873b90cc76f74e660304702bd8267a1799794a11965ddc32b3b8c6f893691c2e,1.19698553846063,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
+5,injected,w060,w062,167,51,3e66fa3167195c9613100306d44082e48dca0f695f538b10f966e7c08e00259c,-33.4156779292117,,True,True,438
+5,control,w060,w062,167,51,95f33143ec4e3ca6df6706fc027686d93cc11f5549733f0b94e7ec46e6a06e5f,-3.943141409761271,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
+6,injected,w058,w060,205,162,9f86b685143042ba4d1b638f1a07ee5e21d670de1b9ba1a8650c6bce22934256,-19.25667789978474,,True,True,193
+6,control,w058,w060,205,162,493dbb5a737867fc88a52d86ebb8c38621cf305ae5942a51b8679f7ad7cdb5d4,1.1582587451950364,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
+7,injected,w060,w062,107,130,ad18e9038fbdcdb400288d67aa8a4a22a497ad26110690442bb03ac2bf86be60,24.770854944529113,,True,True,379
+7,control,w060,w062,107,130,369139b58de2b292c3eb69376c04f17acee1868624c9ec7d2f8cec5c3bfe6a98,-7.250939934015958,Insufficient separation | Insufficient support from pooled CT motion,False,False,
+8,injected,w058,w060,41,263,3be0fd1ce5351c6924d759751a075d5a1344edc88add4bf0897e4a8f471d2944,33.67072744545287,,True,True,50
+8,control,w058,w060,41,263,bb566cc4cb90c28421d30ecdfde3627ee6f3af1158a19ece2f768c929643c35b,10.58862154353991,,True,False,
+9,injected,w060,w062,188,233,37ce222fd1e4776e8bdf195851582bdf1d246fdc1ef567f82519d5b4de945431,-33.55686812337163,,True,True,246
+9,control,w060,w062,188,233,032aa659b0d457d8465d1ed1ec37a177b00a05fb600963ca96a5511f048729e9,-5.457093490383546,Insufficient separation | Insufficient support from pooled CT motion,False,False,
+10,injected,w058,w060,96,286,3574da9d005c10f9705843278ef893f4822a52ada71ef3194b46ddfe01feb4f0,-27.62894608844998,,True,True,351
+10,control,w058,w060,96,286,e6cd3e5f1efc982796824aaa7dd0eeed59de13460915d9118ed2643e95ae0a8f,3.562083788648637,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
+11,injected,w060,w062,48,301,ff06f1df6b871e29c18748472c0da1e325249862a1a1374b3a05d1e645535231,22.048388105675706,,True,True,391
+11,control,w060,w062,48,301,8d03885f49282e6abc7bf37b016254e570a0fb1bc3ea6d389e99fa320b99d6ed,1.7844799355009617,Insufficient separation | Insufficient support from pooled CT motion | Overlapping or touching paths | Contact between meshes,False,False,
