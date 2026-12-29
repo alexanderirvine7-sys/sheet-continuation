@@ -8,7 +8,7 @@ The CPU solver requires no trained model, surface prediction volume, neighboring
 
 ## One continuous switch across 20 mm
 
-Four reported crossings on PHerc. 139 w047 locate a single curved strip. The solver traces the full width at once and returns [two 29 × 209 TIFXYZ meshes](results/strip), each covering about 0.54 cm². Scroll through 105 CT sections in the downloaded [strip viewer](results/strip/review.html). Both traces match their respective reference turns at all 29 positions in column 80, but only 6 in column 107. This is a development example with uneven agreement. Inspect the full profile before using either surface.
+Four reported crossings on PHerc. 139 w047 locate a single curved strip. The solver traces the full width at once and returns [two 29 × 209 TIFXYZ meshes](results/strip), each covering about 0.54 cm². Scroll through 105 CT sections in the downloaded [strip viewer](results/strip/review.html). Both traces match their respective reference turns at all 29 positions in column 80, but only 6 in column 107. This is a development example with uneven agreement. Columns 100.5 through 109 scored just 100/522 (19.2%). Inspect the full profile before using either surface.
 
 ![Long-strip agreement by column, five flat CT renders and matched axial sections at columns 80 and 107.](results/strip/Strip.png)
 
@@ -19,6 +19,17 @@ Across the strip, the paired score is **4,538 / 6,061 (74.9%)** for Sheet Contin
 ![Site 1. Matched CT views of the original guide, greedy tracker, two continuations and TIFXYZ Retrace at w047.](results/figures/site-01.png)
 
 At site 1 on PHerc. 139, the original guide crosses a gap. The two proposed paths separate in the axial section. Both lie within five voxels of their corresponding comparison surfaces at 430 of 493 grid positions. This site informed development. For a failure, see [site 5](results/figures/site-05.png), where the candidates intersect.
+
+## Run a real example
+
+Download the [project ZIP](https://github.com/alexanderirvine7-sys/sheet-continuation/archive/refs/heads/main.zip) and extract it. For the smallest setup, [sheet_continuation.py](sheet_continuation.py) also works as a single file. In a Python 3.11+ virtual environment, run
+
+```sh
+python -m pip install numpy scipy tifffile requests imagecodecs zarr
+python sheet_continuation.py --demo --out trial
+```
+
+Open `trial/review.html` to compare the two paths with the underlying CT. The first run fetches about 39 MB of public scan and guide data. Reuse the cache and choose a new output folder to compare `--adaptive`, or try the full strip with `--demo --knots 45,52 50,80 51,100 53,148 --out strip-trial`. For offline inspection, open either viewer in the extracted project. See [data attribution and noncommercial use](DATA.md) before reusing images or outputs.
 
 ## Try it offline
 
