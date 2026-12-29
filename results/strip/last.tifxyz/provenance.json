@@ -1,0 +1,29 @@
+{
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+  "guide": "w047",
+  "knots": [
+    [
+      45,
+      52
+    ],
+    [
+      50,
+      80
+    ],
+    [
+      51,
+      100
+    ],
+    [
+      53,
+      148
+    ]
+  ],
+  "margin": 4,
+  "anchor": "last",
+  "ct_sha256": "69b0e68b3aa768ce7a4cbcdd126f67d8af4aad4369490e9edc8353365d093ea0",
+  "status": "Experimental strip. Verify in CT before use.",
+  "axis": "y",
+  "source_uuid": "output_tifxyz",
+  "subdivision": 2
+}

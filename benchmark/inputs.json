@@ -1,0 +1,538 @@
+{
+  "139": [
+    {
+      "path": "w045/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/x.tif",
+      "bytes": 467036,
+      "sha256": "5ce438b004c461b0fc5f113323cc60af570eaaa42d1ade3ac2148c318ff477ac"
+    },
+    {
+      "path": "w045/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/y.tif",
+      "bytes": 467036,
+      "sha256": "600b0ae7c89a3a3c8c02024004143287abb9e5cb6d35f0f47689c72f1ba3a34b"
+    },
+    {
+      "path": "w045/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/z.tif",
+      "bytes": 467036,
+      "sha256": "f71fa6469537243fd07e4f5213ee6349301bd6586ed9c539b2479c47021c61c8"
+    },
+    {
+      "path": "w045/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/meta.json",
+      "bytes": 315,
+      "sha256": "9c55159dbcc7e5fba7473e10c2b2d6c1ff841181ef07403072310702f39ca311"
+    },
+    {
+      "path": "w046/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/x.tif",
+      "bytes": 468200,
+      "sha256": "a665418afea74d645858a5dc1cb2af81b3cd78e851e985b883587dbb89aec600"
+    },
+    {
+      "path": "w046/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/y.tif",
+      "bytes": 468200,
+      "sha256": "0997cf3f2295cf26c06dd60504fdda78c1b5f390a76d5cbe16783e5bcc07445b"
+    },
+    {
+      "path": "w046/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/z.tif",
+      "bytes": 468200,
+      "sha256": "a7aa2ff9140564bd83b8bf8b773d7180adb253a55950ae0efedef5865d6d913a"
+    },
+    {
+      "path": "w046/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/meta.json",
+      "bytes": 316,
+      "sha256": "0b350c1be21b5701249cc208fca897abe3bf212e7c4098b5a6f7c8973acc4d1e"
+    },
+    {
+      "path": "w047/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/x.tif",
+      "bytes": 466032,
+      "sha256": "f1440121c43cc4d134f7f1828dba9bec4d3a7724c432da7660d543f2d21858b7"
+    },
+    {
+      "path": "w047/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/y.tif",
+      "bytes": 466032,
+      "sha256": "36179f873268ad0fe60b3baa4cbec280a253a051b680a439ada36474167f1ef3"
+    },
+    {
+      "path": "w047/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/z.tif",
+      "bytes": 466032,
+      "sha256": "aaee32e37cd1626000fbee8c32dbbd1736b5a9ed4394931a45b8c3c9f35b064c"
+    },
+    {
+      "path": "w047/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/meta.json",
+      "bytes": 318,
+      "sha256": "0b8303cc21f733df8e58cd60be29a13e0ca71647013a7a8c25ec9d4b40e0fc92"
+    }
+  ],
+  "1447": [
+    {
+      "path": "w058/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/x.tif",
+      "bytes": 370198,
+      "sha256": "7dd6ffcf44553294a85a80db319b22dfdd53d1dcaf8f2eba3501c999ef4f5c3c"
+    },
+    {
+      "path": "w058/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/y.tif",
+      "bytes": 370198,
+      "sha256": "063128a1e298009a7223677ce309fb5c5350baf2264e350a88aad653c1686358"
+    },
+    {
+      "path": "w058/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/z.tif",
+      "bytes": 370198,
+      "sha256": "be23d7c00a23cd47ca1b88a91b4283e34e875a75c31c0cd963a38b665470dc1d"
+    },
+    {
+      "path": "w058/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/meta.json",
+      "bytes": 287,
+      "sha256": "7354b092ed7add4459b95f64c1c79123226a5599fcf4fbeb73b0348b078f2a2a"
+    },
+    {
+      "path": "w060/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/x.tif",
+      "bytes": 388214,
+      "sha256": "95236e6d94862ab0da66929ce8a44fc3f392220deda5a64df733f2a5e941695e"
+    },
+    {
+      "path": "w060/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/y.tif",
+      "bytes": 388214,
+      "sha256": "513148b4bf7bbbd7a6f1d9a890450b9f34d191ba6bbf31bd81a4cd1fff900620"
+    },
+    {
+      "path": "w060/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/z.tif",
+      "bytes": 388214,
+      "sha256": "0f3a725515a151ead4c60a8c870e9428d937d061def0c1911985a80044dfba32"
+    },
+    {
+      "path": "w060/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/meta.json",
+      "bytes": 282,
+      "sha256": "0d3fae14ff9bd548556f4cd014dc66c5b2703aa62b39f49ffc76825b35f01fbb"
+    },
+    {
+      "path": "w062/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/x.tif",
+      "bytes": 417110,
+      "sha256": "b3e15df0c25d7cdbbe3dd62ddde8745650e5262b72135ec2ef46d8159e46c649"
+    },
+    {
+      "path": "w062/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/y.tif",
+      "bytes": 417110,
+      "sha256": "ac90f5517ca39ff2f0f8562963b93a89022822d2ffa84668e86274a22f5c89ba"
+    },
+    {
+      "path": "w062/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/z.tif",
+      "bytes": 417110,
+      "sha256": "1c00ad6d9f899128e54fa42bdf4268a31cf539c972312320acd6c3b7812ee411"
+    },
+    {
+      "path": "w062/meta.json",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/meta.json",
+      "bytes": 289,
+      "sha256": "d95bd4a59525ad55ac15bcf0203723645a075b4aaf5c988af0644e6852f04338"
+    }
+  ],
+  "voluta": [
+    {
+      "path": "PHerc0139_t043/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t043/x.tif",
+      "bytes": 1476461,
+      "sha256": "aa661940e991e9df013b16d3de44545a3c1a0177e78e5c425af71e606008ab7a"
+    },
+    {
+      "path": "PHerc0139_t043/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t043/y.tif",
+      "bytes": 1402331,
+      "sha256": "35ed2a85838235efda98199d9e4e41498a0d47c3005d728fe3002998bb446710"
+    },
+    {
+      "path": "PHerc0139_t043/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t043/z.tif",
+      "bytes": 1228144,
+      "sha256": "0ae1637ed2443f1cb4ebbac2af93b6f2a7c3d8878b3af67ffad1a44f16985963"
+    },
+    {
+      "path": "PHerc0139_t043/mark.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t043/mark.tif",
+      "bytes": 37141,
+      "sha256": "adbf86944a5afa1c9d66f4870d0b3c75069ead2a4f85733cb5fc815296e82fb3"
+    },
+    {
+      "path": "PHerc0139_t043/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t043/meta.json",
+      "bytes": 451,
+      "sha256": "a529ad414985551e213bb2cb669e88ad89c22599daf25c07f8bc86ef2006d8b0"
+    },
+    {
+      "path": "PHerc0139_t044/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t044/x.tif",
+      "bytes": 1488060,
+      "sha256": "1995d0faa1e6f3d9a8df8b30009061b007c561e11de8efc4844153cbd47ea9fc"
+    },
+    {
+      "path": "PHerc0139_t044/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t044/y.tif",
+      "bytes": 1418251,
+      "sha256": "a3b2a8ee08c4fab56ef9e9b4160d2492974124967dd6db3848cd4efab870b143"
+    },
+    {
+      "path": "PHerc0139_t044/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t044/z.tif",
+      "bytes": 1234504,
+      "sha256": "d2343af5852fdd1b4e29abea5f644f5b15772b438a2d8df153acb9f0ad32feb2"
+    },
+    {
+      "path": "PHerc0139_t044/mark.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t044/mark.tif",
+      "bytes": 38891,
+      "sha256": "96fce36bb8618e19a4d5da550a2804642e1272c8c14ff5ca3d35814aee92e48b"
+    },
+    {
+      "path": "PHerc0139_t044/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t044/meta.json",
+      "bytes": 470,
+      "sha256": "fb73b5dba5e69a47574fd90da88a9150f63ede92db647cffee4667b3d0df9e7f"
+    },
+    {
+      "path": "PHerc0139_t045/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t045/x.tif",
+      "bytes": 1504097,
+      "sha256": "33b2e1b12c5dbc6474980df535a94a5e06d254819d6826173459c2ef1a05335f"
+    },
+    {
+      "path": "PHerc0139_t045/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t045/y.tif",
+      "bytes": 1432383,
+      "sha256": "c21e5cf7aef6e1b492536b506e3b21bad4e9b8569c61b2eaa3fd67bd578db981"
+    },
+    {
+      "path": "PHerc0139_t045/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t045/z.tif",
+      "bytes": 1244747,
+      "sha256": "ce4a6e5636baa24943d4f2ffdeae1223d9987aef59afcd88e6b139dc5afffea1"
+    },
+    {
+      "path": "PHerc0139_t045/mark.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t045/mark.tif",
+      "bytes": 38931,
+      "sha256": "411253aec5eec0d5bef40ea0763fe91528c4772f3e98fcba14bca6b232aebe26"
+    },
+    {
+      "path": "PHerc0139_t045/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t045/meta.json",
+      "bytes": 451,
+      "sha256": "a8caf0a09e11df3b4f02ffc38ca203314e235225228a2a4de58b9b320b35bcff"
+    },
+    {
+      "path": "PHerc0139_t046/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t046/x.tif",
+      "bytes": 1529171,
+      "sha256": "09055222c1f735365df386233421ff7e7b0aef1b2027ee580715507a4a074657"
+    },
+    {
+      "path": "PHerc0139_t046/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t046/y.tif",
+      "bytes": 1461784,
+      "sha256": "c2645238d858e54bfb1ef65f0c9b6066256eba62f6471919818764b5955bad3e"
+    },
+    {
+      "path": "PHerc0139_t046/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t046/z.tif",
+      "bytes": 1267703,
+      "sha256": "160192a9cf93db724504778d76ba2bf582311c0c4e847d79a64e7989b51d0386"
+    },
+    {
+      "path": "PHerc0139_t046/mark.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t046/mark.tif",
+      "bytes": 39831,
+      "sha256": "f7ea65e614268c98be3d9359a5edda7194060ef4c0d10e9b31e01f8ec3630367"
+    },
+    {
+      "path": "PHerc0139_t046/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t046/meta.json",
+      "bytes": 459,
+      "sha256": "b916af9a17dd8f47db70d5f27e7062813f913b41a14dac9835f68f6f5bc73e92"
+    },
+    {
+      "path": "PHerc0139_t047/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t047/x.tif",
+      "bytes": 1559305,
+      "sha256": "09fe334badf65800876058a6ea7f331099ef26bfa2c687712d30f69ea9739841"
+    },
+    {
+      "path": "PHerc0139_t047/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t047/y.tif",
+      "bytes": 1491825,
+      "sha256": "f4681b86e530c561dfcc883daa63be5b9e006b99f27e329d08c074dd9b3459d7"
+    },
+    {
+      "path": "PHerc0139_t047/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t047/z.tif",
+      "bytes": 1295198,
+      "sha256": "462f82ce0af1fd825c8f457fd0f6f47fa9b14c19c574f26364c2712601164c8e"
+    },
+    {
+      "path": "PHerc0139_t047/mark.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t047/mark.tif",
+      "bytes": 47396,
+      "sha256": "8d257f53f4546b65069189695c86bf7c4c4fe677dd62917455b065dbe1ae51dc"
+    },
+    {
+      "path": "PHerc0139_t047/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t047/meta.json",
+      "bytes": 471,
+      "sha256": "d384652794071274218ed2c8f4af6df092e2f43f7daa4ab75b64e6ee62c0c58b"
+    }
+  ],
+  "retrace": [
+    {
+      "path": "w046",
+      "url": "https://raw.githubusercontent.com/iamwangxi/tifxyz-retrace/a2c26a25f381296b7aa1c8fc9b77f2973e7a6398/examples/w046-split.zip",
+      "bytes": 12336395,
+      "sha256": "71716c1a126d7670f16342d3174b634135100d1a8f8d9b7065e09dbbf611cc9c",
+      "members": {
+        "tifxyz-w046-split/w046/w046-split_A.tifxyz/x.tif": {
+          "bytes": 617828,
+          "sha256": "f7d33faafe338b8df8074c3a84706fb67b7d79287eea16144a1e4d5499bd60b8"
+        },
+        "tifxyz-w046-split/w046/w046-split_A.tifxyz/y.tif": {
+          "bytes": 617828,
+          "sha256": "e325bc67aada8fa60a6428cfbb76fda700d61c6c6293350b4276841d1c87e012"
+        },
+        "tifxyz-w046-split/w046/w046-split_A.tifxyz/z.tif": {
+          "bytes": 617828,
+          "sha256": "d30f8750015b1bc6aa975fc316de75e56abc3f41f08e1e01f8d72285ded38359"
+        },
+        "tifxyz-w046-split/w046/w046-split_B.tifxyz/x.tif": {
+          "bytes": 617828,
+          "sha256": "f35f5d48ab4bce0b01cd774d4178b1f5875df1e429472a3e9d205acafea35f0c"
+        },
+        "tifxyz-w046-split/w046/w046-split_B.tifxyz/y.tif": {
+          "bytes": 617828,
+          "sha256": "288f561420e022e8fb0ad0cda3342b005ed5bac028855e79676b599e64fbd685"
+        },
+        "tifxyz-w046-split/w046/w046-split_B.tifxyz/z.tif": {
+          "bytes": 617828,
+          "sha256": "c2784b041410e75c70cfbf40650f4fd05ee5256132f76606fcc2f7373a7d5412"
+        }
+      }
+    },
+    {
+      "path": "w047",
+      "url": "https://raw.githubusercontent.com/iamwangxi/tifxyz-retrace/a2c26a25f381296b7aa1c8fc9b77f2973e7a6398/examples/w047-split.zip",
+      "bytes": 11423191,
+      "sha256": "2e4747cb7e41ac3f13cd2a6d91020fd0b99c383ae006db010a330ba795dc7d1b",
+      "members": {
+        "tifxyz-w047-split/w047/w047-split_A.tifxyz/x.tif": {
+          "bytes": 576740,
+          "sha256": "64db86251c406d1c8076a644281898db5892769c3631750cd4e4c378395a9372"
+        },
+        "tifxyz-w047-split/w047/w047-split_A.tifxyz/y.tif": {
+          "bytes": 576740,
+          "sha256": "7f94d6db432d63c9cc116b29a4c1dd9a97fdb7f82ce36931fef5c0f2c55adc6d"
+        },
+        "tifxyz-w047-split/w047/w047-split_A.tifxyz/z.tif": {
+          "bytes": 576740,
+          "sha256": "b20f18a42289b00d21d45954b02498c7c3e03c7b3442b12badce7d4ca1e8d0a6"
+        },
+        "tifxyz-w047-split/w047/w047-split_B.tifxyz/x.tif": {
+          "bytes": 576740,
+          "sha256": "3aa52e8f2d664ba237584a899b3e7b2e3de4aeed56898bc7170ff7258bf91290"
+        },
+        "tifxyz-w047-split/w047/w047-split_B.tifxyz/y.tif": {
+          "bytes": 576740,
+          "sha256": "84d7e32018dda303a0ba6769a7441694ef8bf75fb5d9cde872b6d20ceebc7aac"
+        },
+        "tifxyz-w047-split/w047/w047-split_B.tifxyz/z.tif": {
+          "bytes": 576740,
+          "sha256": "72ea348fc46238c43e25883fe86de157f2cd44b5f7fb9c2ba7b51a471b7ce3b3"
+        }
+      }
+    }
+  ],
+  "holdout": [
+    {
+      "path": "PHerc0139_t109/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t109/x.tif",
+      "bytes": 751213,
+      "sha256": "c774b38b8cc58ad43b186e5216e09e033112f68024dbcf5ae9ce494bb1c75bf1"
+    },
+    {
+      "path": "PHerc0139_t109/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t109/y.tif",
+      "bytes": 711271,
+      "sha256": "8359e6dbd8ea36091a705a7ebf0e00e7a4ed2d50f9f5f3c242d46737b36f7900"
+    },
+    {
+      "path": "PHerc0139_t109/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t109/z.tif",
+      "bytes": 623396,
+      "sha256": "66d6a0c39cbb9b0366f17ab3fe5f83a330f6c02187071a41f04e777fb8fb8ec7"
+    },
+    {
+      "path": "PHerc0139_t109/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t109/meta.json",
+      "bytes": 465,
+      "sha256": "c13dd33bacfbc3ae71591af327fc52c85094e8325123ce75406a1914491c5b28"
+    },
+    {
+      "path": "PHerc0139_t101/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t101/x.tif",
+      "bytes": 1135150,
+      "sha256": "a211cdd7d90217bf491dd9881cd07ff918e56c2aeec5719f88b98b8d4dfa4a92"
+    },
+    {
+      "path": "PHerc0139_t101/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t101/y.tif",
+      "bytes": 1083173,
+      "sha256": "810e31e14d6c0de1e5b359835fe0ec264f858738421e0db8e8f61cf09810bd08"
+    },
+    {
+      "path": "PHerc0139_t101/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t101/z.tif",
+      "bytes": 933719,
+      "sha256": "a44752ce0a1f6b131c8123697a114e8459b225ba30fa465878455bc398f697a1"
+    },
+    {
+      "path": "PHerc0139_t101/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t101/meta.json",
+      "bytes": 439,
+      "sha256": "94e3c113f79d1b0a1eab6fdc9bd68ba8761bacfc657b0ce5cb60c84fc9dc68fb"
+    },
+    {
+      "path": "PHerc0139_t090/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t090/x.tif",
+      "bytes": 1657135,
+      "sha256": "291994ed61ba1c88ae46dadf837f11d143c6172b13e4bd84ef758a0f9c2a6f2e"
+    },
+    {
+      "path": "PHerc0139_t090/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t090/y.tif",
+      "bytes": 1579348,
+      "sha256": "7d9215ac96bfbc73e2b6ebb511fd6169c7f0d7bb76f58bb77bb7759bc1a63e4c"
+    },
+    {
+      "path": "PHerc0139_t090/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t090/z.tif",
+      "bytes": 1343021,
+      "sha256": "79ac5d9f9756916a9c92bead73414e263a1cdb74851d2ec7b20747b9d2f9c566"
+    },
+    {
+      "path": "PHerc0139_t090/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t090/meta.json",
+      "bytes": 451,
+      "sha256": "8d58e0b65e558fa634d1631524a71663e86b116cbcb3e2327387537499ccfc18"
+    },
+    {
+      "path": "PHerc0139_t080/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t080/x.tif",
+      "bytes": 1681403,
+      "sha256": "2823a967847de89d71d7147080f0a04e465a1f05473da6aee9f8cef168627a6e"
+    },
+    {
+      "path": "PHerc0139_t080/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t080/y.tif",
+      "bytes": 1608178,
+      "sha256": "145ff3d1bae716f511bcdbbf1cd760b5e9576eac0a4e15b36bcc01cc9614a4d9"
+    },
+    {
+      "path": "PHerc0139_t080/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t080/z.tif",
+      "bytes": 1364458,
+      "sha256": "31b390913c1b6f120117d29604491e2815c8b2ae3da8e896c676d7921717b166"
+    },
+    {
+      "path": "PHerc0139_t080/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t080/meta.json",
+      "bytes": 462,
+      "sha256": "e0049494a255bb3af2bc3e4838763abbc7dc28274b8fc089c25d53bfc6a44b48"
+    },
+    {
+      "path": "PHerc0139_t071/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t071/x.tif",
+      "bytes": 1752731,
+      "sha256": "1046a64f883caf92720b2cd6161660ee343dd87579dbb72eebfc043b5205b3b0"
+    },
+    {
+      "path": "PHerc0139_t071/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t071/y.tif",
+      "bytes": 1681612,
+      "sha256": "68d3f19897c6fc5d75d73aa0afe268a5cba2e36904b1794434c3dd00f21c4426"
+    },
+    {
+      "path": "PHerc0139_t071/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t071/z.tif",
+      "bytes": 1424057,
+      "sha256": "5db51bed434a9290faa5399961daea7280f6e0c4744cd0bb59f4d588c6a1fab3"
+    },
+    {
+      "path": "PHerc0139_t071/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t071/meta.json",
+      "bytes": 469,
+      "sha256": "7d00c8c978530e8110535a8fe6ce2e020fc727e29e73ea59093e430bc5f58dcd"
+    },
+    {
+      "path": "PHerc0139_t091/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t091/x.tif",
+      "bytes": 1654136,
+      "sha256": "f72b04f48c20f405b3d997e23c8f0e8f4a4fa66cb7eaad63c04dbf49762b6817"
+    },
+    {
+      "path": "PHerc0139_t091/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t091/y.tif",
+      "bytes": 1574437,
+      "sha256": "f0c1f19405bcf373a4176bec3974a1880d501d9483160d252322693fd49ed5d0"
+    },
+    {
+      "path": "PHerc0139_t091/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t091/z.tif",
+      "bytes": 1342686,
+      "sha256": "f79fe93087b0fbed653a9535b5d972d6bf26118544295cf12e5a534c8c20385a"
+    },
+    {
+      "path": "PHerc0139_t091/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t091/meta.json",
+      "bytes": 460,
+      "sha256": "96207c2e7cd809935b95af1780dcf72bb971b9b058adb0fde2ecc14508dc5f4b"
+    },
+    {
+      "path": "PHerc0139_t088/x.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t088/x.tif",
+      "bytes": 1612520,
+      "sha256": "61f28e7aa459d2bc7be4be152dea6cd7247a8dfac183c4368bf4fcf10f56ca6d"
+    },
+    {
+      "path": "PHerc0139_t088/y.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t088/y.tif",
+      "bytes": 1536175,
+      "sha256": "4878e9b09a026aacd42f83f8637a4536fa18374b713021d484c04daa8b278fa3"
+    },
+    {
+      "path": "PHerc0139_t088/z.tif",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t088/z.tif",
+      "bytes": 1307016,
+      "sha256": "81183f4854ef02aba1e3806a12a3798fd3225df361f69ad2eefa3b3e769bd20a"
+    },
+    {
+      "path": "PHerc0139_t088/meta.json",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/pherc139-unrolled/6e15b439022713a8629c8861170540dab69c42a0/turns/PHerc0139_t088/meta.json",
+      "bytes": 461,
+      "sha256": "a92ed0175a9a5894833545608d64dc652454ef53e0242895aaaa51973eb20beb"
+    }
+  ]
+}

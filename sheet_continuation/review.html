@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sheet Continuation · CT review</title>
+<style>
+:root{--ink:#1a2929;--muted:#586461;--teal:#086956;--light:#dcded6;--paper:#f6f5f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Segoe UI',sans-serif}
+main{max-width:1240px;margin:0 auto;padding:32px 4vw 60px}header,.row,.legend,.range,nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--ink);padding-bottom:15px}
+.tag,small,.k{font-family:Consolas,monospace;font-size:12px;letter-spacing:.055em;text-transform:uppercase} .tag{color:var(--teal);font-weight:bold}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.032em}
+h1{font-size:clamp(34px,4vw,56px);margin-top:12px}h2{font-size:31px}h3{font-weight:600;font-size:16px}
+p{font-size:15px;color:var(--muted);max-width:84ch;margin-top:8px}
+button,select{font:inherit;font-size:15px;color:var(--ink);background:white;border:1px solid #bac2bb;cursor:pointer;padding:8px 13px;border-radius:5px;max-width:100%}
+button:hover,select:hover,button.selected{border-color:var(--teal);background:#dfede5}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c76e29}
+nav{justify-content:flex-start;gap:8px;margin:22px 0}nav select{font-weight:600}
+nav .counter{margin-left:auto;font-size:13px;color:var(--muted)}
+#switch{display:flex;gap:6px;flex-wrap:wrap}#switch button{font-size:13px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:28px;align-items:start}
+.panel{border-radius:7px;overflow:hidden;background:#102123;color:white}
+.legend,.range{padding:12px 17px;justify-content:flex-start;font-size:14px}.legend label{cursor:pointer}.range{background:#203234}
+input{accent-color:var(--teal);vertical-align:middle}input[type=range]{flex:1;min-width:54px;accent-color:#91e1d5}
+label{white-space:nowrap}.canvas{position:relative;background:#000}canvas{width:100%;display:block}
+.legend button{margin-left:auto;color:#eee;background:transparent;font-size:13px;padding:4px 10px;border-color:#859796}
+.legend button:hover{background:#305550}.a{color:#72f9e5}.b{color:#ffbd60}.g{color:#fbfbfc}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.side{min-width:0}.verdict{color:#00634d;background:#e0eee6;padding:15px 17px;border-radius:5px;border-left:4px solid #148167}
+.verdict.no{color:#894723;background:#f3e6d9;border-color:#ac5926}.verdict b{font-size:18px}.verdict p{font-size:14px;line-height:1.42;color:inherit}
+.side h3{margin-top:18px}.barrow{display:grid;grid-template-columns:94px 1fr 49px;gap:7px;align-items:center;font-size:13px;margin-top:6px}
+.barrow :last-child{text-align:right;font-variant-numeric:tabular-nums}.bar{height:8px;background:#e0e4dc}.bar div{height:100%;background:#8d9995}.accent{font-weight:bold;color:#126552}.accent .bar div{background:#087560}
+section{margin-top:36px;border-top:1px solid #b8c1ba;padding-top:24px}
+#comp{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px;margin-top:16px}
+#comp h3{margin-bottom:8px}#comp canvas{margin-bottom:5px;background:#111}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--light);padding:9px 10px;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:500}
+.wrap{overflow:auto;margin-top:13px}footer{margin-top:36px;border-top:1px solid #b8c1ba;padding-top:18px;font-size:13px;color:#52615c}
+a{color:var(--teal)}[hidden]{display:none!important}.space{margin-top:18px}
+@media(max-width:840px){.work{grid-template-columns:1fr}.side{max-width:640px}#comp{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding-top:16px}nav select{width:100%}header{gap:6px}}
+@media(max-width:440px){.legend{gap:5px;font-size:12px;padding:7px}.legend button{margin:0}.range{font-size:13px}.counter{display:none}#comp{gap:8px}#comp h3{font-size:14px}}
+</style></head>
+<body><main>
+<header><span class="tag">Vesuvius Challenge &nbsp; / &nbsp; Surface repair study</span><small>CT review &nbsp; · &nbsp; v1.0</small></header>
+<h1>Following two papyrus sheets</h1>
+<p>A surface trace can cross a gap and continue on the next sheet. Start at each edge of the patch and follow the CT texture inward. Where the two paths separate, inspect both before accepting either.</p>
+<nav id="nav"><button id="prev" aria-label="Previous site">←</button><select id="pick" aria-label="Test site"></select><button id="next" aria-label="Next site">→</button><span class="counter" id="count"></span></nav>
+<div class="row" style="margin:18px 0 13px"><h2 id="headline"></h2><span class="k" id="coords"></span></div>
+<div class="work"><div>
+<div class="panel">
+<div class="legend"><label class="g"><input type="checkbox" id="guide" checked> Guide</label>
+<label class="a"><input type="checkbox" id="first" checked> From left</label>
+<label class="b"><input type="checkbox" id="last" checked> From right</label>
+<button id="hide">Hide paths</button></div>
+<div class="canvas"><canvas id="view" width="1130" height="628" aria-label="CT sampled along surface normals with two paths"></canvas></div>
+<div class="range"><label for="slice">Cross-section</label><input type="range" min="0" max="8" value="4" id="slice"><span id="num"></span></div>
+</div>
+<p class="note">The guide lies at zero depth in this curved section. Downward is positive depth along the guide normal. The full height spans 156 voxels. Each section starts one original grid interval farther across the patch.</p>
+</div>
+<div class="side">
+<div class="verdict" id="verdict"><b id="status"></b><p id="reason"></p></div>
+<h3 id="pairtitle">Paired agreement</h3><div id="bars"></div>
+<p class="note" id="explain"></p>
+<h3>Geometry checks</h3>
+<table><tbody id="numbers"></tbody></table>
+</div></div>
+<section id="compare">
+<div class="row"><h2>Same location, different traces</h2><div id="switch"><button id="fl1" class="selected">Left anchor</button><button id="fl2">Right anchor</button></div></div>
+<p>Top row shows the flat CT texture of the selected surface. Below, the lines show where each mesh intersects the same axial CT slice. The white dashed line above represents the original guide.</p>
+<div id="comp"></div><p id="xyinfo" class="note"></p>
+</section>
+<section id="overall"><h2>How often do both paths agree?</h2>
+<p>Each site has 493 paired positions. Both paths must land within five voxels of their respective reference surfaces. The raw rate counts proposed paths before any geometry checks. The last column counts every withheld position as a miss.</p>
+<div class="wrap"><table><thead><tr><th>Evaluation</th><th>Sites</th><th>Greedy</th><th>Single columns</th><th>Raw pairs</th><th>Exported sites</th><th>After checks</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p id="comparison"></p><p>PHerc. 139 uses VOLUTA as a comparison surface. Sites 0 and 1 informed development. The PHerc. 1447 tests inject a switch between two actual meshes. None of the comparison surfaces are confirmed ground truth. A high score does not establish that ink is readable.</p>
+<p id="caution"></p></section>
+<footer id="credits">CT and source meshes adapted from Giorgio Angelotti et al., <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge – CT Scans of Herculaneum Papyri</a>. Reference data from <a href="https://github.com/AndreasHad04/pherc139-unrolled">VOLUTA</a> and <a href="https://github.com/iamwangxi/tifxyz-retrace">TIFXYZ Retrace</a>. Cropped, resampled and annotated for review under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Independent project with AI assistance.</footer>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id), el=tag=>document.createElement(tag);
+const labels={reported:"Reported switch",injected:"Injected switch",replication:"New injected switch",uncertain:"Disputed location",control:"Control",audit:"VOLUTA jump",custom:"Custom patch"};
+const names={guide:"Guide",greedy:"Greedy",nearest:"Nearest peak",columns:"Single columns",continuation:"Continuation",retrace:"Retrace"};
+const colors=["#66ffe9","#ffb954"];
+const pct=x=>(100*x).toFixed(1)+"%";
+let chosen=0,anchor=0,hide=false;
+function raster(canvas,img,scale=1){
+ const [w,h,s]=img,bytes=atob(s),tmp=el("canvas");tmp.width=w;tmp.height=h;
+ let g=tmp.getContext("2d"),pixels=g.createImageData(w,h);
+ for(let j=0;j<bytes.length;j++){
+ const v=(bytes.charCodeAt(j)-24)*255/144;
+ pixels.data.set([v,v,v,255],4*j);
+ }
+ g.putImageData(pixels,0,0);
+ if(scale){canvas.width=w*scale;canvas.height=h*scale}
+ const c=canvas.getContext("2d");c.imageSmoothingEnabled=true;c.imageSmoothingQuality="high";
+ c.drawImage(tmp,0,0,canvas.width,canvas.height);return c;
+}
+function line(c,color,width,dashed=false){
+ c.lineJoin=c.lineCap="round";c.setLineDash(dashed?[11,9]:[]);
+ c.lineWidth=width+2;c.strokeStyle="rgba(6,18,19,.62)";c.stroke();
+ c.strokeStyle=color;c.lineWidth=width;c.stroke();c.setLineDash([]);
+}
+function draw(){
+ const item=data.items[chosen], k=+$("slice").value, s=item.sections[k],can=$("view");
+ const c=raster(can,s.image,0);
+ $("num").textContent=(k+1)+" / "+item.sections.length;
+ if(item.centers){
+   const [row,col]=item.centers[k];
+   $("coords").textContent="Row "+row+"  /  Column "+col+"  /  "+item.report.site.axis+" direction";
+ }
+ if(item.counts){
+   const points=item.counts[k];
+   $("pairtitle").textContent="Whole strip agreement";
+   $("explain").textContent="At this column, both paths match VOLUTA within five voxels at "+points.continuation+" of 29 positions. Greedy matches at "+points.greedy+" and Retrace at "+points.retrace+".";
+   $("reason").textContent=points.continuation<15?"Low agreement in this section. Inspect both paths in CT.":"Check both paths in CT. Even a high score can conceal a sheet switch.";
+ }
+ if(hide)return;
+ if($("guide").checked){c.beginPath();c.moveTo(0,314);c.lineTo(1130,314);line(c,"white",2,true)}
+ s.lines.forEach((z,j)=>{
+ if(!$(j?"last":"first").checked)return;
+ c.beginPath();z.forEach((v,i)=>c.lineTo(5+10*i,314+4*v));line(c,colors[j],3.4);
+ c.beginPath();c.arc(j?1124:6,314,6,0,2*Math.PI);c.fillStyle=colors[j];c.fill()
+ });
+}
+function comparison(item){
+ const b=item.detail;$("compare").hidden=!b;if(!b)return;
+ $("comp").replaceChildren();
+ for(const [key,surfaces] of Object.entries(b.flat)){
+ let box=el("div"),name=el("h3");name.textContent=names[key];
+ const flat=el("canvas"),xy=el("canvas");box.append(name,flat,xy);$("comp").append(box);
+ raster(flat,surfaces[key==="guide"?0:anchor],2);
+ const ctx=raster(xy,b.image,3);
+ if(!hide)b.traces[key].forEach((segs,k)=>{
+ if(key==="guide"?!$("guide").checked:!$(k?"last":"first").checked)return;
+ ctx.beginPath();for(let [a,q] of segs){ctx.moveTo(3*(a[0]+.5),3*(a[1]+.5));ctx.lineTo(3*(q[0]+.5),3*(q[1]+.5))}
+ line(ctx,key==="guide"?"white":colors[k],key==="guide"||anchor===k?3:1.6);
+ });
+ }
+ $("xyinfo").textContent="Axial origin (x, y, z) = ("+b.origin.join(", ")+"). CT window 24–168. Flat textures average three depth samples. Guide is shared. Retrace uses m7 predictions and appears only where the published output overlaps.";
+}
+function nameOf(s){return (s.group==="custom"?"":"PHerc. "+(s.group==="1447"?"1447":"139")+"   ·   ")+s.mesh.replace("PHerc0139_","")}
+function addRow(target,vals){
+ const tr=el("tr");vals.forEach(v=>{let cell=el("td");cell.textContent=String(v);tr.append(cell)});$(target).append(tr)
+}
+function select(i){
+ chosen=(i+data.items.length)%data.items.length;
+ const item=data.items[chosen], r=item.report, s=r.site;
+ $("pick").value=chosen;$("count").textContent=(chosen+1)+" of "+data.items.length+" sites";
+ $("headline").textContent=nameOf(s);
+ $("coords").textContent="Row "+s.row+"  /  Column "+s.col+"  /  "+s.axis+" direction";
+ $("verdict").classList.toggle("no",!r.export);
+ $("status").textContent=r.export?"Two review candidates":"Export withheld";
+ const scores=item.scores||{},poor=scores.continuation!==undefined&&scores.continuation<.5;
+ $("reason").textContent=r.export?(poor?"Low reference agreement. Geometry checks passed, but the sheet assignments are unreliable.":"Both patches passed local geometry checks. Verify their identity in the scan."):(r.reasons.join(". ")+". Paths shown for diagnosis only.");
+ $("numbers").replaceChildren();addRow("numbers",["Median gap",Math.abs(r.median_gap).toFixed(1)+" vox"]);addRow("numbers",["Maximum shift",r.peak_shift.toFixed(1)+" vox"]);
+ addRow("numbers",["Mesh contacts",r.contacts]);addRow("numbers",["Self-contacts",r.geometry.reduce((a,g)=>a+g.intersections,0)]);
+ $("bars").replaceChildren();$("pairtitle").hidden=!item.scores;
+ for(const key of ["guide","nearest","greedy","columns","continuation","retrace"]){
+ if(scores[key]===undefined)continue;
+ let row=el("div"),name=el("span"),bar=el("div"),fill=el("div"),val=el("span");
+ row.className="barrow"+(key==="continuation"?" accent":"");name.textContent=names[key];bar.className="bar";bar.append(fill);
+ fill.style.width=pct(scores[key]);val.textContent=pct(scores[key]);row.append(name,bar,val);$("bars").append(row)
+ }
+ $("explain").textContent=item.scores?"Both paths within five voxels at the same grid position, before filtering. Reference surfaces from "+(s.group==="139"?"VOLUTA.":"the two original meshes."):(s.cohort==="control"?"Control with no injected switch.":s.cohort==="audit"?"The published audit marks a jump but provides no target paths.":"No paired reference for this site.");
+ $("slice").max=item.sections.length-1;
+ if(item.sections.length>9)$("slice").value=Math.floor(item.sections.length/2);
+ draw();comparison(item);
+}
+$("prev").onclick=()=>select(chosen-1);$("next").onclick=()=>select(chosen+1);
+$("pick").onchange=e=>select(+e.target.value);
+$("slice").oninput=draw;
+$("hide").onclick=()=>{hide=!hide;$("hide").textContent=hide?"Show paths":"Hide paths";draw();comparison(data.items[chosen])};
+for(const id of ["guide","first","last"])$(id).onchange=()=>{draw();comparison(data.items[chosen])};
+["fl1","fl2"].forEach((id,i)=>$(id).onclick=()=>{anchor=i;$("fl1").classList.toggle("selected",!i);$("fl2").classList.toggle("selected",!!i);comparison(data.items[chosen])});
+data.items.forEach((it,i)=>{const s=it.report.site;$("pick").add(new Option(String(s.id).padStart(2,"0")+"   /   "+labels[s.cohort]+"   /   "+nameOf(s),i))});
+$("nav").hidden=data.items.length===1;$("overall").hidden=!data.summary;$("credits").hidden=!data.summary&&!data.items[0].counts;
+if(data.summary){for(const row of data.summary.rows)addRow("summary",row);$("comparison").textContent=data.summary.comparison;$("caution").textContent=data.summary.caution}
+select(0);
+</script></body></html>

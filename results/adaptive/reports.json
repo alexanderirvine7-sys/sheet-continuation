@@ -1,0 +1,1524 @@
+[
+  {
+    "site": 0,
+    "export": true,
+    "reasons": [],
+    "median_gap": 20.892280498138348,
+    "minimum_gap": 7.135608782941374,
+    "peak_shift": 63.38214525391124,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.13009110382105632,
+    "shared_weight": 0.0,
+    "shared_gap": 31.540865914388995
+  },
+  {
+    "site": 1,
+    "export": true,
+    "reasons": [],
+    "median_gap": 15.685753104151743,
+    "minimum_gap": 2.1038885591639866,
+    "peak_shift": 33.30173448969022,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.11042701592482329,
+    "shared_weight": 0.0,
+    "shared_gap": 16.159162540902514
+  },
+  {
+    "site": 2,
+    "export": true,
+    "reasons": [],
+    "median_gap": 14.390884897471487,
+    "minimum_gap": 5.234373055331339,
+    "peak_shift": 35.250289581422976,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.09562994065118328,
+    "shared_weight": 0.0,
+    "shared_gap": 18.63538240903651
+  },
+  {
+    "site": 3,
+    "export": true,
+    "reasons": [],
+    "median_gap": 14.937921940410156,
+    "minimum_gap": 5.020186401213641,
+    "peak_shift": 24.959051166605384,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.12575284355716537,
+    "shared_weight": 0.0,
+    "shared_gap": 14.500301366431913
+  },
+  {
+    "site": 4,
+    "export": true,
+    "reasons": [],
+    "median_gap": -16.58681038859093,
+    "minimum_gap": 8.839705399679257,
+    "peak_shift": 21.550894384896274,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1213200165112982,
+    "shared_weight": 0.0,
+    "shared_gap": -12.168211223793993
+  },
+  {
+    "site": 5,
+    "export": false,
+    "reasons": [
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 11.094355806600635,
+    "minimum_gap": -0.6888283574051257,
+    "peak_shift": 25.430085391644894,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 11,
+    "pitch": 2.5,
+    "slope_residual": 0.12567885449573143,
+    "shared_weight": 0.0,
+    "shared_gap": 16.58661386544436
+  },
+  {
+    "site": 6,
+    "export": true,
+    "reasons": [],
+    "median_gap": 28.656665241780537,
+    "minimum_gap": 10.799892292880415,
+    "peak_shift": 38.867129876375884,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.07074324076074623,
+    "shared_weight": 0.0,
+    "shared_gap": 30.72109485965758
+  },
+  {
+    "site": 7,
+    "export": true,
+    "reasons": [],
+    "median_gap": 24.39620020428766,
+    "minimum_gap": 13.796047655299965,
+    "peak_shift": 32.02695753086073,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.0657222395061521,
+    "shared_weight": 0.0,
+    "shared_gap": 26.984277049250736
+  },
+  {
+    "site": 8,
+    "export": false,
+    "reasons": [
+      "Fold or self-contact"
+    ],
+    "median_gap": 23.824468557235186,
+    "minimum_gap": 2.781855561937767,
+    "peak_shift": 61.914894576972756,
+    "geometry": [
+      {
+        "ok": false,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 16,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 54
+      },
+      {
+        "ok": false,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 1,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.11595781407062715,
+    "shared_weight": 0.0,
+    "shared_gap": 33.556665945391146
+  },
+  {
+    "site": 9,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion"
+    ],
+    "median_gap": 6.307325272532359,
+    "minimum_gap": 2.185773809130759,
+    "peak_shift": 10.877331866477727,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.15679892749957525,
+    "shared_weight": 0.8719570999830095,
+    "shared_gap": 6.494538738317915
+  },
+  {
+    "site": 10,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -1.6678901006427573,
+    "minimum_gap": -0.7652717583934393,
+    "peak_shift": 5.19208407896701,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 16,
+    "pitch": 2.5,
+    "slope_residual": 0.043088693731820525,
+    "shared_weight": 0.0,
+    "shared_gap": -0.320526038110736
+  },
+  {
+    "site": 11,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -0.670365326308316,
+    "minimum_gap": -1.6350289591923268,
+    "peak_shift": 7.538017917180412,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 154,
+    "pitch": 2.5,
+    "slope_residual": 0.10907791554575323,
+    "shared_weight": 0.0,
+    "shared_gap": -4.708376208838131
+  },
+  {
+    "site": 12,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 0.46668624246902274,
+    "minimum_gap": -1.361637332491349,
+    "peak_shift": 5.772153352841382,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 165,
+    "pitch": 2.5,
+    "slope_residual": 0.0730761291434781,
+    "shared_weight": 0.0,
+    "shared_gap": -0.59315885058073
+  },
+  {
+    "site": 13,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 3.572115499725332,
+    "minimum_gap": -0.5728673031923565,
+    "peak_shift": 10.854476982298074,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 3,
+    "pitch": 2.5,
+    "slope_residual": 0.1259456389639559,
+    "shared_weight": 0.0,
+    "shared_gap": 3.3324965490525535
+  },
+  {
+    "site": 14,
+    "export": true,
+    "reasons": [],
+    "median_gap": 23.106224538450252,
+    "minimum_gap": 13.801743104967384,
+    "peak_shift": 27.61816889715052,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.17734753356549018,
+    "shared_weight": 1.0,
+    "shared_gap": 23.106224538450252
+  },
+  {
+    "site": 15,
+    "export": true,
+    "reasons": [],
+    "median_gap": 24.45181594380089,
+    "minimum_gap": 16.83742845611805,
+    "peak_shift": 33.56221085758423,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1340862644650275,
+    "shared_weight": 0.0,
+    "shared_gap": 26.199388727416142
+  },
+  {
+    "site": 16,
+    "export": true,
+    "reasons": [],
+    "median_gap": 25.533283312464267,
+    "minimum_gap": 19.111225873601406,
+    "peak_shift": 32.44537111884179,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.2061751577568578,
+    "shared_weight": 1.0,
+    "shared_gap": 25.533283312464267
+  },
+  {
+    "site": 17,
+    "export": true,
+    "reasons": [],
+    "median_gap": 32.30565086556155,
+    "minimum_gap": 30.358604163563214,
+    "peak_shift": 34.90106908442428,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1607529555627511,
+    "shared_weight": 1.0,
+    "shared_gap": 32.30565086556155
+  },
+  {
+    "site": 18,
+    "export": true,
+    "reasons": [],
+    "median_gap": 27.809879769533822,
+    "minimum_gap": 20.7679766272491,
+    "peak_shift": 33.16072399305389,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.17101179144498121,
+    "shared_weight": 1.0,
+    "shared_gap": 27.809879769533822
+  },
+  {
+    "site": 19,
+    "export": true,
+    "reasons": [],
+    "median_gap": 27.761314765375698,
+    "minimum_gap": 25.848203491287464,
+    "peak_shift": 35.11212627455235,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.22176104884996684,
+    "shared_weight": 1.0,
+    "shared_gap": 27.761314765375698
+  },
+  {
+    "site": 20,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 2.705968712701529,
+    "minimum_gap": -6.519640103630508,
+    "peak_shift": 8.324473984830941,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 246,
+    "pitch": 2.5,
+    "slope_residual": 0.18437309342109726,
+    "shared_weight": 1.0,
+    "shared_gap": 2.705968712701529
+  },
+  {
+    "site": 21,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 2.8270694145314534,
+    "minimum_gap": -1.2728312279191463,
+    "peak_shift": 7.730732496717534,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 20,
+    "pitch": 2.5,
+    "slope_residual": 0.11378860853669166,
+    "shared_weight": 0.0,
+    "shared_gap": 0.6853031323560832
+  },
+  {
+    "site": 22,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 1.1215751874946047,
+    "minimum_gap": -5.048134019563768,
+    "peak_shift": 5.8483874461322785,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 252,
+    "pitch": 2.5,
+    "slope_residual": 0.19745274591746192,
+    "shared_weight": 1.0,
+    "shared_gap": 1.1215751874946047
+  },
+  {
+    "site": 23,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion"
+    ],
+    "median_gap": 4.640433134437227,
+    "minimum_gap": 3.556610211330132,
+    "peak_shift": 7.717272188645716,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.17673791588281992,
+    "shared_weight": 1.0,
+    "shared_gap": 4.640433134437227
+  },
+  {
+    "site": 24,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 2.9798335282232773,
+    "minimum_gap": -1.9333022717807413,
+    "peak_shift": 9.414856566770004,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 83,
+    "pitch": 2.0,
+    "slope_residual": 0.1561471581242096,
+    "shared_weight": 0.8458863249683835,
+    "shared_gap": 2.562033311193934
+  },
+  {
+    "site": 25,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 2.6133014034797277,
+    "minimum_gap": -0.8915542665630194,
+    "peak_shift": 9.602857289619514,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 13,
+    "pitch": 2.0,
+    "slope_residual": 0.11757299911331767,
+    "shared_weight": 0.0,
+    "shared_gap": 4.55080462195331
+  },
+  {
+    "site": 26,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 0.13171892548404607,
+    "minimum_gap": -6.689675904388979,
+    "peak_shift": 10.196935270980973,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 377,
+    "pitch": 2.0,
+    "slope_residual": 0.10828534414200948,
+    "shared_weight": 0.0,
+    "shared_gap": 0.12748581391508063
+  },
+  {
+    "site": 27,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -3.180657681691261,
+    "minimum_gap": -0.38483515721322237,
+    "peak_shift": 10.668271537664822,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 9,
+    "pitch": 2.0,
+    "slope_residual": 0.12794120869249195,
+    "shared_weight": 0.0,
+    "shared_gap": 0.9075590084567591
+  },
+  {
+    "site": 28,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -1.5945053064254822,
+    "minimum_gap": -2.4266891383368314,
+    "peak_shift": 9.013980131198881,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 11,
+    "pitch": 2.0,
+    "slope_residual": 0.06436449494334151,
+    "shared_weight": 0.0,
+    "shared_gap": -4.183657866655343
+  },
+  {
+    "site": 29,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths"
+    ],
+    "median_gap": 4.345422592068285,
+    "minimum_gap": 0.8066825307735004,
+    "peak_shift": 8.9383685081981,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.0,
+    "slope_residual": 0.12931431354275494,
+    "shared_weight": 0.0,
+    "shared_gap": 0.3264771905657249
+  },
+  {
+    "site": 30,
+    "export": false,
+    "reasons": [
+      "Insufficient support from pooled CT motion"
+    ],
+    "median_gap": 11.092947162995447,
+    "minimum_gap": 6.422702044711923,
+    "peak_shift": 15.478183613408152,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.0,
+    "slope_residual": 0.1497289710511835,
+    "shared_weight": 0.5891588420473393,
+    "shared_gap": 8.9537160974574
+  },
+  {
+    "site": 31,
+    "export": true,
+    "reasons": [],
+    "median_gap": 22.197577135686707,
+    "minimum_gap": 10.990483904381573,
+    "peak_shift": 28.095294557799807,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.18515939149919217,
+    "shared_weight": 1.0,
+    "shared_gap": 22.197577135686707
+  },
+  {
+    "site": 32,
+    "export": true,
+    "reasons": [],
+    "median_gap": 32.688961995630144,
+    "minimum_gap": 13.647890211456332,
+    "peak_shift": 44.21789735505138,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.13007347609541048,
+    "shared_weight": 0.0,
+    "shared_gap": 37.47248817333509
+  },
+  {
+    "site": 33,
+    "export": true,
+    "reasons": [],
+    "median_gap": 23.73427016513498,
+    "minimum_gap": 20.969476897188017,
+    "peak_shift": 27.965365152263495,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.15543879673102481,
+    "shared_weight": 0.8175518692409922,
+    "shared_gap": 23.960212858097755
+  },
+  {
+    "site": 34,
+    "export": true,
+    "reasons": [],
+    "median_gap": 28.27529277881674,
+    "minimum_gap": 20.16909712609276,
+    "peak_shift": 31.504420296927563,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1425269722537982,
+    "shared_weight": 0.3010788901519279,
+    "shared_gap": 30.817638940614767
+  },
+  {
+    "site": 35,
+    "export": true,
+    "reasons": [],
+    "median_gap": 21.22445488658121,
+    "minimum_gap": 16.09844674814018,
+    "peak_shift": 25.572259566844465,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.15154512140095971,
+    "shared_weight": 0.6618048560383882,
+    "shared_gap": 22.65668514655952
+  },
+  {
+    "site": 36,
+    "export": true,
+    "reasons": [],
+    "median_gap": 26.32037841318018,
+    "minimum_gap": 16.56550080362433,
+    "peak_shift": 32.003170767344336,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.09701287257330718,
+    "shared_weight": 0.0,
+    "shared_gap": 31.456024995999638
+  },
+  {
+    "site": 37,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths"
+    ],
+    "median_gap": -5.303856548831232,
+    "minimum_gap": 0.9612875511371488,
+    "peak_shift": 12.392998734271014,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.21053277529339592,
+    "shared_weight": 1.0,
+    "shared_gap": -5.303856548831232
+  },
+  {
+    "site": 38,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": 6.734680093538641,
+    "minimum_gap": -4.345999072058854,
+    "peak_shift": 11.848905249190205,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 5,
+    "pitch": 2.5,
+    "slope_residual": 0.14018133677031772,
+    "shared_weight": 0.20725347081270828,
+    "shared_gap": 6.459467077236255
+  },
+  {
+    "site": 39,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths"
+    ],
+    "median_gap": -5.392744913230858,
+    "minimum_gap": 0.9549810424168301,
+    "peak_shift": 8.993959067098524,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1408130737742031,
+    "shared_weight": 0.2325229509681237,
+    "shared_gap": -1.6115207062998493
+  },
+  {
+    "site": 40,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -0.8132511699572191,
+    "minimum_gap": -4.765413173117759,
+    "peak_shift": 6.024226351588383,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 212,
+    "pitch": 2.5,
+    "slope_residual": 0.14182262960672193,
+    "shared_weight": 0.2729051842688768,
+    "shared_gap": -0.17622126176231023
+  },
+  {
+    "site": 41,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion"
+    ],
+    "median_gap": -8.617923098999523,
+    "minimum_gap": 5.407598634305836,
+    "peak_shift": 12.06402439690362,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 0,
+    "pitch": 2.5,
+    "slope_residual": 0.1800666652148,
+    "shared_weight": 1.0,
+    "shared_gap": -8.617923098999523
+  },
+  {
+    "site": 42,
+    "export": false,
+    "reasons": [
+      "Insufficient separation",
+      "Insufficient support from pooled CT motion",
+      "Overlapping or touching paths",
+      "Contact between meshes"
+    ],
+    "median_gap": -1.9076101772107172,
+    "minimum_gap": -1.9670050464764754,
+    "peak_shift": 7.314585928409246,
+    "geometry": [
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      },
+      {
+        "ok": true,
+        "triangles": 896,
+        "invalid_vertices": 0,
+        "degenerate_triangles": 0,
+        "reversed_edges": 0,
+        "alternate_diagonal_warnings": 0,
+        "intersections": 0
+      }
+    ],
+    "contacts": 30,
+    "pitch": 2.5,
+    "slope_residual": 0.11280135113546055,
+    "shared_weight": 0.0,
+    "shared_gap": -0.17277150652136775
+  }
+]

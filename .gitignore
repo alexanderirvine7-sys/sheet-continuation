@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+cache/
+demo/
+replay/
+live/
+validation/
+*.egg-info/
+build/
+dist/
+.mpl/
+.ruff_cache/

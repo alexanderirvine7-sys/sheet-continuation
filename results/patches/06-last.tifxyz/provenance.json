@@ -1,0 +1,16 @@
+{
+  "center": [
+    74,
+    68
+  ],
+  "guide": "w046",
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+  "cohort": "reported",
+  "anchor": "last",
+  "site": 6,
+  "status": "Experimental candidate. Verify in CT before use.",
+  "license": "CC BY-NC 4.0. See DATA.md",
+  "axis": "x",
+  "source_uuid": "output_tifxyz",
+  "subdivision": 2
+}

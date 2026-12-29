@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.14
+tifffile>=2024.9.20
+requests>=2.32
+zarr>=3.0
+imagecodecs>=2024.9.22

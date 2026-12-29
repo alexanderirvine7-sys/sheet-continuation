@@ -1,0 +1,9 @@
+# Direct dependencies and optional tests/plots, as run on CPython 3.14.2.
+numpy==2.6.0
+scipy==1.18.1
+tifffile==2026.12.12
+requests==2.34.2
+imagecodecs==2026.11.11
+zarr==3.5.0
+pytest==9.2.0
+matplotlib==3.11.2

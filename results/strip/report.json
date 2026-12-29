@@ -1,0 +1,77 @@
+{
+  "export": true,
+  "reasons": [],
+  "median_gap": 14.551506042480469,
+  "minimum_gap": 3.3670654296875,
+  "peak_shift": 64.62457275390625,
+  "geometry": [
+    {
+      "ok": true,
+      "triangles": 11648,
+      "invalid_vertices": 0,
+      "degenerate_triangles": 0,
+      "reversed_edges": 0,
+      "alternate_diagonal_warnings": 0,
+      "intersections": 0
+    },
+    {
+      "ok": true,
+      "triangles": 11648,
+      "invalid_vertices": 0,
+      "degenerate_triangles": 0,
+      "reversed_edges": 0,
+      "alternate_diagonal_warnings": 0,
+      "intersections": 0
+    }
+  ],
+  "contacts": 0,
+  "pitch": 2.5,
+  "alternate_geometry": [
+    {
+      "ok": true,
+      "triangles": 11648,
+      "invalid_vertices": 0,
+      "degenerate_triangles": 0,
+      "reversed_edges": 0,
+      "alternate_diagonal_warnings": 0,
+      "intersections": 0
+    },
+    {
+      "ok": true,
+      "triangles": 11648,
+      "invalid_vertices": 0,
+      "degenerate_triangles": 0,
+      "reversed_edges": 0,
+      "alternate_diagonal_warnings": 0,
+      "intersections": 0
+    }
+  ],
+  "alternate_contacts": 0,
+  "ct_sha256": "69b0e68b3aa768ce7a4cbcdd126f67d8af4aad4369490e9edc8353365d093ea0",
+  "shape": [
+    29,
+    209
+  ],
+  "margin": 4,
+  "knots": [
+    [
+      45,
+      52
+    ],
+    [
+      50,
+      80
+    ],
+    [
+      51,
+      100
+    ],
+    [
+      53,
+      148
+    ]
+  ],
+  "axis": "y",
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+  "guide": "w047"
+}
